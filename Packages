@@ -103,6 +103,32 @@ Size: 588216
 SHA256: 0fa2177d7cd3fc7557b1a7b66eb0ac545861528007d58f48ca87f28c232c77ff
 Readme: apps/fruitdabs/README_08ee1ecb.md
 
+Package: fruitsurf
+Version: 0.3
+Date: 2026-12-16
+Name: FruitSurf
+Description: A small web browser with ad block and MP4 video
+Depiction: A small web browser for the in-game phone in GTA VI, with an ad block and MP4 video: a FruitBasket app for a jailbroken PS5. Pages are drawn by NetSurf 3.11 on the console itself and steered with the controller.
+ .
+ A screenshot from the PS5.
+ .
+ Not made by or affiliated with the NetSurf project.
+Changes: A small web browser on the in-game phone, drawn by NetSurf 3.11 and steered with the controller.
+ - Text, pictures, links and forms: Wikipedia, DuckDuckGo's HTML search, Hacker News, CNN Lite, NPR Text. No JavaScript, so YouTube, X and the new Reddit don't work.
+ - Ad block: about 90,000 ad and tracker hosts refused.
+ - MP4 video (H.264 + AAC) from a direct link or a page's video tag. This passes the PC tests and is not confirmed on a console yet.
+ - D-pad moves the pointer, Cross clicks, Triangle opens the keyboard, L1 / R1 page, Square goes back.
+ Don't sign in to anything important: connections are encrypted, but the app can't check who the server is.
+ Needs FruitBasket 0.3.0 or newer. Send install-fruitsurf.elf to the console's ELF loader (port 9021) with the game closed.
+ ...
+Author: rigid94
+Icon: apps/fruitsurf/icon_50aa04cf68d0.bc7
+IconSHA256: 50aa04cf68d0b34a8b4a606cbf310b22192c48306f9d6f276d9a528e7e30bac5
+Filename: apps/fruitsurf/fruitsurf_0.3_9a3df0bb.elf
+Size: 14694672
+SHA256: 9a3df0bb12e69923d6ceb4a60e3447afa92eee9cd619f2e609869b402e8d2d0b
+Readme: apps/fruitsurf/README_7eda2a5b.md
+
 Package: fruittube
 Version: 1.0
 Date: 2026-12-16
