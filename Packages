@@ -103,6 +103,28 @@ Size: 588216
 SHA256: 0fa2177d7cd3fc7557b1a7b66eb0ac545861528007d58f48ca87f28c232c77ff
 Readme: apps/fruitdabs/README_08ee1ecb.md
 
+Package: fruitscape
+Version: 0.1
+Date: 2026-12-16
+Name: FruitScape
+Description: Old School RuneScape on the phone: your RuneLite window, streamed from your PC
+Depiction: FruitScape shows the RuneLite window of your own PC on the phone and sends the pointer, clicks and a few keys back.
+ RuneLite itself stays on the PC: run FruitScape Host there (it comes with the app, see its GitHub page) and pair the console once with the code it shows.
+ For your home network. Not made by or connected to Jagex or RuneLite.
+Changes: Old School RuneScape on the in-game phone. RuneLite keeps running on your own PC; FruitScape shows it on the phone and sends your pointer and clicks back.
+ - Fills the upright phone: the scene and chat box on top, the map and side panel below. R3 shows the whole game sideways.
+ - D-pad moves the pointer, Cross clicks, Square right-clicks, L1 / R1 zoom, L2 / R2 are the mouse wheel, Triangle opens the menu (typing, Enter, Escape, picture quality).
+ - Pairs once with a 6-digit code, then connects by itself.
+ - Works with RuneLite started from the Jagex Launcher, and with Stretched Mode on.
+ ...
+Author: rigid94
+Icon: apps/fruitscape/icon_14ce20c8ce60.bc7
+IconSHA256: 14ce20c8ce607aad3e74ae7a6b34a438b079de4e601de8f4ff24cb380c93a0f0
+Filename: apps/fruitscape/fruitscape_0.1_05b9c31c.elf
+Size: 606632
+SHA256: 05b9c31c8bb25f99b78051797ee5d7bbe3201706be42b8e3913150fd5c0282c2
+Readme: apps/fruitscape/README_f833eab0.md
+
 Package: fruitsurf
 Version: 0.3
 Date: 2026-12-16
@@ -116,7 +138,7 @@ Depiction: A small web browser for the in-game phone in GTA VI, with an ad block
 Changes: A small web browser on the in-game phone, drawn by NetSurf 3.11 and steered with the controller.
  - Text, pictures, links and forms: Wikipedia, DuckDuckGo's HTML search, Hacker News, CNN Lite, NPR Text. No JavaScript, so YouTube, X and the new Reddit don't work.
  - Ad block: about 90,000 ad and tracker hosts refused.
- - MP4 video (H.264 + AAC) from a direct link or a page's video tag. This passes the PC tests and is not confirmed on a console yet.
+ - MP4 video (H.264 + AAC) from a direct link or a page's video tag. Plays on a PS5; its sound there is not confirmed yet.
  - D-pad moves the pointer, Cross clicks, Triangle opens the keyboard, L1 / R1 page, Square goes back.
  Don't sign in to anything important: connections are encrypted, but the app can't check who the server is.
  Needs FruitBasket 0.3.0 or newer. Send install-fruitsurf.elf to the console's ELF loader (port 9021) with the game closed.
@@ -127,7 +149,7 @@ IconSHA256: 50aa04cf68d0b34a8b4a606cbf310b22192c48306f9d6f276d9a528e7e30bac5
 Filename: apps/fruitsurf/fruitsurf_0.3_9a3df0bb.elf
 Size: 14694672
 SHA256: 9a3df0bb12e69923d6ceb4a60e3447afa92eee9cd619f2e609869b402e8d2d0b
-Readme: apps/fruitsurf/README_7eda2a5b.md
+Readme: apps/fruitsurf/README_665560a1.md
 
 Package: fruittube
 Version: 1.0
