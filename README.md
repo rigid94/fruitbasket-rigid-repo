@@ -33,11 +33,13 @@ Each app's source is in its own repo, tagged per release.
 
 ![Fruitcord's Settings page on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/Fruitcord/main/docs/settings.jpg)
 
+### FruitFreebies
+
+![FruitFreebies' Settings page on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitFreebies/main/docs/settings.jpg)
+
 ### Fruit Chess
 
-![The Fruit Chess board as the app draws it, made on a PC: the start, a piece picked up, and the promotion chooser](https://raw.githubusercontent.com/rigid94/FruitChess/main/docs/board.png)
-
-*The board as the app draws it, made on a PC. Not a screenshot from the console.*
+![A game against the computer in Fruit Chess on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitChess/main/docs/on-the-phone.jpg)
 
 ### FruitDabs
 
