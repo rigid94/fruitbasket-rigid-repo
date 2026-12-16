@@ -25,6 +25,12 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 | `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) | Small web browser (NetSurf) with ad block and MP4 video. No JavaScript | GPL-2.0 engine with GPL-3.0 SDKs: see its README |
 | `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) | Unofficial YouTube player | GPL-3.0 |
 
+### New: FruitScape
+
+<img src="https://raw.githubusercontent.com/rigid94/FruitScape/v0.1/icon.png" width="96" alt="FruitScape icon">
+
+![Old School RuneScape in FruitScape on the GTA VI phone](https://raw.githubusercontent.com/rigid94/FruitScape/v0.1/docs/on-the-phone.jpg)
+
 Each app's source is in its own repo, tagged per release.
 
 ## How it updates
