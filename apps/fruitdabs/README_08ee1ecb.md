@@ -2,6 +2,8 @@
 
 Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
 
+*The app's About page, a screenshot from the PS5.*
+
 ## Based on puffco-ps5 by bennyshoes420
 
 FruitDabs is a fork of puffco-ps5 by bennyshoes420. The original app is theirs: the whole Bluetooth stack (raw HCI on the PS5's controller, pairing, GATT), the Lorax protocol client, the PC simulator the tests run against, and the first phone screens. Their commits are kept at the start of this repository's history.

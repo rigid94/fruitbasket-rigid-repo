@@ -80,24 +80,28 @@ SHA256: 306a65d005e9fb30e51c2c1002a2acf5bf6ab87296d999af59111b50616ab874
 Readme: apps/fruitchess/README_6662fcf1.md
 
 Package: fruitdabs
-Version: 1.1
+Version: 1.1.1
 Date: 2026-12-16
 Name: FruitDabs
 Description: Control a Puffco Peak Pro over the PS5's own Bluetooth. Based on puffco-ps5 by bennyshoes420
 Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
-Changes: FruitDabs controls a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth.
- It is a fork of puffco-ps5 by bennyshoes420, who wrote the original app: the Bluetooth stack, the Lorax protocol client and the first screens. This is its first release under its own name.
- Send install-fruitdabs.elf to the console's ELF loader (port 9021) with FruitBasket 0.3.0 or newer running. It takes one app slot. Don't run it next to puffco-ps5's Puffco app: only one program can drive the Bluetooth controller. Coming from that app, pair again with Scan & connect (the Peak Pro in pairing mode).
- - Finds a Puffco by its Bluetooth company id, whatever it is named.
- - Several Puffcos: a list of the ones in range, up to four remembered pairings, switching between them.
+ .
+ The app's About page, a screenshot from the PS5.
+Changes: Every text now stays inside its row.
+ - The game neither cuts nor wraps a text, so a long value ran over its row's title: the status on the first tab most visibly. Long values are now cut with "..." to what their row leaves them (the device's name, profile names, names in the Puffcos in range list).
+ - The status has the whole row, on up to two lines.
+ - Settings: the lights line is two short lines, brightness and stealth, then the lantern and its color.
+ - About page: shorter lines. The credit to puffco-ps5 by bennyshoes420 has its own row.
+ - Device tab: the shortcuts line reads "L3 shortcuts: Square, Circle, X".
+ Install: send install-fruitdabs.elf to the console's ELF loader (port 9021) with FruitBasket 0.3.0 or newer running. It replaces 1.1 and keeps your pairings.
  ...
 Author: rigid94, based on puffco-ps5 by bennyshoes420
 Icon: apps/fruitdabs/icon_0ca55c3d4042.bc7
 IconSHA256: 0ca55c3d4042bd864fb67a9ea7e6e5da87bac9dc43a2a124034508c7da62f209
-Filename: apps/fruitdabs/fruitdabs_1.1_60135c92.elf
-Size: 604608
-SHA256: 60135c920c34c9119737768739167ed65f169c5bc01fecb0a819bdffd92d2ef7
-Readme: apps/fruitdabs/README_7756aea5.md
+Filename: apps/fruitdabs/fruitdabs_1.1.1_0fa2177d.elf
+Size: 588216
+SHA256: 0fa2177d7cd3fc7557b1a7b66eb0ac545861528007d58f48ca87f28c232c77ff
+Readme: apps/fruitdabs/README_08ee1ecb.md
 
 Package: fruittube
 Version: 1.0
