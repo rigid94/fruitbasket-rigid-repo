@@ -1,0 +1,108 @@
+Package: discord
+Version: 1.0
+Date: 2026-12-16
+Name: Fruitcord
+Description: Unofficial Discord client: a bot of yours reads and writes from the phone
+Depiction: An unofficial Discord client for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. It signs in as a Discord bot that you make. On the in-game phone you read the servers the bot is in, write and reply with the console keyboard, and get a toast in the game when someone writes to the bot or mentions it or you.
+ .
+ Fruitcord is not made by, endorsed by or connected to Discord Inc.
+Changes: Fruitcord 1.0, built for FruitBasket 0.3.0. It does what 0.9 does; if you have 0.9 there is nothing new to learn.
+ - Read and write in the servers your bot is in, reply, react, open threads, view pictures, get toasts in the game
+ - Voice channels with the controller's microphone: mute, soundboard, each person's volume for you, a row that takes you back to your call
+ - A server's voice channels are listed first
+ - Send the newest photo from the game's camera or the newest PS5 screenshot to a channel
+ Fruitcord signs in as a Discord bot that you make, never as your own account. Setup is in the README.
+Author: rigid94
+Icon: apps/discord/icon_f21e269253b3.bc7
+IconSHA256: f21e269253b37fb20c00b8cb0eff85ee9edf9bd7a71a4aa992abe31737f95ac3
+Filename: apps/discord/discord_1.0_7896fea7.elf
+Size: 9582848
+SHA256: 7896fea7a17cbe17f338d9168c99e3fa93b6640b20178560cdf6bae05ae8b725
+Readme: apps/discord/README_3e509608.md
+
+Package: freebies
+Version: 0.1
+Date: 2026-12-16
+Name: FruitFreebies
+Description: Free stuff near you from Trash Nothing, with alerts for new listings
+Depiction: Free stuff near you on the GTA VI phone, for FruitBasket on a PS5.
+ .
+ It lists what people are giving away around your ZIP code, newest first, shows each listing with its photos, opens the listing's page in the PS5's browser, and puts a toast on screen while you play when something new is listed.
+ .
+ The listings come from Trash Nothing through its public API. FruitFreebies is not made by or connected with Trash Nothing, and it is not the Freebie Alerts app: that app has no public API, so this one reads one of the open sources such apps draw on.
+ .
+ - Free items around a US ZIP code, within 5, 10, 25 or 50 miles, with each one's age and distance
+ - Search, and more pages
+ - Photos and the description on the phone's own screen
+ - Alerts for new listings, for everything or only for words you choose
+ .
+ ...
+Changes: Free stuff near you, on the phone in GTA VI.
+ - Items people are giving away around your US ZIP code, newest first
+ - Choose 5, 10, 25 or 50 miles
+ - Search, photos, descriptions, and how far away each item is
+ - Open a listing in the PS5's browser to reply to it
+ - Alerts while you play when something new is listed, for everything or only for words you choose
+ You need your own free API key from trashnothing.com/app/developer: enter it in Settings with your ZIP code, then Refresh.
+ Needs FruitBasket 0.2.9 or newer. Not made by Trash Nothing.
+Author: rigid94
+Icon: apps/freebies/icon_ddfbab30d684.bc7
+IconSHA256: ddfbab30d6843945b797bdcc0d7c3c37afb60453ceec66774f2996398cf01589
+Filename: apps/freebies/freebies_0.1_2bd7597d.elf
+Size: 1216832
+SHA256: 2bd7597d210888118ec5a6da130c13682944f60563a1a12597d900ec4af8bc67
+Readme: apps/freebies/README_e8b75b78.md
+
+Package: fruitchess
+Version: 0.1
+Date: 2026-12-16
+Name: Fruit Chess
+Description: Play chess on Lichess against a friend or the computer, on the phone
+Depiction: Chess against a friend, or the computer, on the in-game phone: a FruitBasket app that plays on Lichess through its official Board API. The board is drawn on the phone and played with the controller.
+ .
+ The board as the app draws it (made by the drawing test on a PC, not a screenshot from the console).
+ .
+ Not made by, or affiliated with, Lichess or Chess.com.
+Changes: Chess on the in-game phone, played on Lichess through its official Board API.
+ - Challenge a friend by Lichess username, or accept theirs. They can play from the Lichess site, the mobile app or their own phone in the game.
+ - Practice against the computer, levels 1 to 8.
+ - The board is drawn on the phone: D-pad moves, Cross picks up and puts down, Triangle opens the menu (draw, resign, claim the win, turn the board), Circle goes back.
+ - 5 minutes a side and up, or days per move. Lichess does not allow faster games for apps like this.
+ - Sign in from a phone or PC on the same network: the app shows the address. Nobody types a token on the console.
+ Needs FruitBasket 0.3.0 and a free Lichess account for each player. Send install-fruitchess.elf to the console's ELF loader (port 9021).
+ Not made by or affiliated with Lichess.
+Author: rigid94
+Icon: apps/fruitchess/icon_c5058bf0cd11.bc7
+IconSHA256: c5058bf0cd1140d9569892345be0d2d75f8aeee64e2907b455415c223d0eeced
+Filename: apps/fruitchess/fruitchess_0.1_306a65d0.elf
+Size: 678512
+SHA256: 306a65d005e9fb30e51c2c1002a2acf5bf6ab87296d999af59111b50616ab874
+Readme: apps/fruitchess/README_6662fcf1.md
+
+Package: fruittube
+Version: 1.0
+Date: 2026-12-16
+Name: FruitTube
+Description: Anonymous YouTube on the phone screen, with SponsorBlock skipping
+Depiction: An unofficial YouTube player for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. Search or open Trending on the in-game phone, pick a video, and it plays on the phone's screen with the sound through the TV. Live broadcasts play too.
+ .
+ FruitTube is not made by, endorsed by or connected to YouTube, Google, Rockstar, Take-Two or SponsorBlock.
+ .
+ It intentionally has no Google login and no YouTube API key. Search and the video streams come through the configured Invidious-compatible proxy; SponsorBlock data comes from SponsorBlock's public API. Videos play on the phone's own screen. Nothing opens the PS5 browser.
+Changes: YouTube on the phone's own screen, no sign-in. Now built with the FruitBasket 0.3.0 SDK.
+ - Search with the PS5 keyboard, or open Trending
+ - Videos play on the phone at 240p with sound through the TV
+ - Live broadcasts play too, about 15 seconds behind
+ - Play / Pause, seek 10 seconds at a time, and a Volume row
+ - Sponsor sections marked on SponsorBlock are skipped (you can turn that off)
+ - If the phone closes during a cutscene or a call, reopen FruitTube and the video carries on
+ New in 1.0: rebuilt and tested on FruitBasket 0.3.0, and a live video no longer shows an error line under its controls.
+ Needs FruitBasket 0.2.9 or newer. Search and video come through a public Invidious instance; you can point the app at your own in proxy.txt.
+Author: rigid94
+Icon: apps/fruittube/icon_cd63f4b86952.bc7
+IconSHA256: cd63f4b86952634cef9677e57830f36e4b535ec59896c716e858c6cbf542d24a
+Filename: apps/fruittube/fruittube_1.0_c9ff4963.elf
+Size: 5462384
+SHA256: c9ff4963d705b777a32c38f6f2707d6d09fe4d295ff40e555a2d35588d106002
+Readme: apps/fruittube/README_753b79d6.md
+
