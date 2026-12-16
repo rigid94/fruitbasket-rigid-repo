@@ -15,23 +15,45 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 
 ## Apps
 
-| package | app | what it does | license |
-| --- | --- | --- | --- |
-| `discord` | [Fruitcord](https://github.com/rigid94/Fruitcord) | Unofficial Discord client. Signs in as a bot you make | GPL-3.0 |
-| `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) | Free stuff near you, from Trash Nothing. Needs your own API key | GPL-3.0 |
-| `fruitchess` | [Fruit Chess](https://github.com/rigid94/FruitChess) | Chess on Lichess, played with the controller | GPL-3.0 |
-| `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) | Controls a Puffco Peak Pro over the PS5's Bluetooth. A fork of [puffco-ps5](https://github.com/bennyshoes420/puffco-ps5) by bennyshoes420 | GPL-3.0 |
-| `fruitscape` | [FruitScape](https://github.com/rigid94/FruitScape) | Old School RuneScape: shows RuneLite from your own Windows PC, which runs a small host program | GPL-3.0 |
-| `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) | Small web browser (NetSurf) with ad block and MP4 video. No JavaScript | GPL-2.0 engine with GPL-3.0 SDKs: see its README |
-| `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) | Unofficial YouTube player | GPL-3.0 |
-
-### New: FruitScape
-
-<img src="https://raw.githubusercontent.com/rigid94/FruitScape/v0.1/icon.png" width="96" alt="FruitScape icon">
-
-![Old School RuneScape in FruitScape on the GTA VI phone](https://raw.githubusercontent.com/rigid94/FruitScape/v0.1/docs/on-the-phone.jpg)
+| | package | app | what it does | license |
+| --- | --- | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/rigid94/Fruitcord/main/icon.png" width="48" alt="Fruitcord icon"> | `discord` | [Fruitcord](https://github.com/rigid94/Fruitcord) | Unofficial Discord client. Signs in as a bot you make | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitFreebies/main/icon.png" width="48" alt="FruitFreebies icon"> | `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) | Free stuff near you, from Trash Nothing. Needs your own API key | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitChess/main/icon.png" width="48" alt="Fruit Chess icon"> | `fruitchess` | [Fruit Chess](https://github.com/rigid94/FruitChess) | Chess on Lichess, played with the controller | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitDabs/main/icon.png" width="48" alt="FruitDabs icon"> | `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) | Controls a Puffco Peak Pro over the PS5's Bluetooth. A fork of [puffco-ps5](https://github.com/bennyshoes420/puffco-ps5) by bennyshoes420 | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitScape/main/icon.png" width="48" alt="FruitScape icon"> | `fruitscape` | [FruitScape](https://github.com/rigid94/FruitScape) | Old School RuneScape: shows RuneLite from your own Windows PC, which runs a small host program | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitSurf/main/icon.png" width="48" alt="FruitSurf icon"> | `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) | Small web browser (NetSurf) with ad block and MP4 video. No JavaScript | GPL-2.0 engine with GPL-3.0 SDKs: see its README |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitTube/main/icon.png" width="48" alt="FruitTube icon"> | `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) | Unofficial YouTube player | GPL-3.0 |
 
 Each app's source is in its own repo, tagged per release.
+
+## Screenshots
+
+### Fruitcord
+
+![Fruitcord's Settings page on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/Fruitcord/main/docs/settings.jpg)
+
+### Fruit Chess
+
+![The Fruit Chess board as the app draws it, made on a PC: the start, a piece picked up, and the promotion chooser](https://raw.githubusercontent.com/rigid94/FruitChess/main/docs/board.png)
+
+*The board as the app draws it, made on a PC. Not a screenshot from the console.*
+
+### FruitDabs
+
+![The FruitDabs About page on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitDabs/main/docs/about.jpg)
+
+### FruitScape
+
+![Old School RuneScape in FruitScape on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitScape/main/docs/on-the-phone.jpg)
+
+### FruitSurf
+
+![FruitSurf showing a CNN Lite article on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitSurf/main/docs/browsing.jpg)
+
+### FruitTube
+
+![A live broadcast playing in FruitTube on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitTube/main/docs/live.jpg)
 
 ## How it updates
 
