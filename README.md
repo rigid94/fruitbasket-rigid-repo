@@ -20,6 +20,7 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 | `discord` | [Fruitcord](https://github.com/rigid94/Fruitcord) | Unofficial Discord client. Signs in as a bot you make | GPL-3.0 |
 | `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) | Free stuff near you, from Trash Nothing. Needs your own API key | GPL-3.0 |
 | `fruitchess` | [Fruit Chess](https://github.com/rigid94/FruitChess) | Chess on Lichess, played with the controller | GPL-3.0 |
+| `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) | Controls a Puffco Peak Pro over the PS5's Bluetooth. A fork of [puffco-ps5](https://github.com/bennyshoes420/puffco-ps5) by bennyshoes420 | GPL-3.0 |
 | `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) | Unofficial YouTube player | GPL-3.0 |
 
 Each app's source is in its own repo, tagged per release.
