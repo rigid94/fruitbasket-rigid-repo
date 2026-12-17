@@ -1,4 +1,4 @@
-# Fruit Chess
+# FruitChess
 
 Chess against a friend, or the computer, on the in-game phone: a FruitBasket app that plays on Lichess through its official Board API. The board is drawn on the phone and played with the controller.
 
@@ -12,16 +12,19 @@ Chess.com has no way for another app to make a move. Its only public interface, 
 
 ## Playing
 
-1. Open Fruit Chess on the phone, then Lichess account. The page shows an address such as http://192.168.1.50:8721.
+1. Open FruitChess on the phone, then the Settings tab (L1 / R1 switch tabs). It shows an address such as http://192.168.1.50:8721.
 2. Open that address on a phone or PC on the same network and press Sign in with Lichess. Lichess asks you to approve the app (playing games, reading and sending challenges), then sends you back. Nobody types a token. If that doesn't work on your network, the same page takes a personal access token pasted from lichess.org/account/oauth/token (scopes: board:play, challenge:read, challenge:write).
-3. Back on the first page: set Opponent to your friend's Lichess username, pick the time and your color, and Send challenge. They accept on Lichess (the site, the mobile app, or their own Fruit Chess) and the board comes up. A challenge they send you shows under Challenge for you.
+3. On the Play tab: set Opponent to your friend's Lichess username, pick the time and your color, and Send challenge. They accept on Lichess (the site, the mobile app, or their own FruitChess) and the board comes up. A challenge they send you shows under Challenge for you.
+4. Or play the computer on the Practice tab: levels 1 to 8, with its own time and color.
+
+About, at the top right of each tab, has the link to this repository and the credits.
 
 On the board:
 
 Button · Does
 D-pad · moves the cursor (hold to keep going)
 Cross · picks up a piece, then puts it down on a marked square
-Circle · puts the piece back; with nothing in hand, back to the first page
+Circle · puts the piece back; with nothing in hand, back to the tab you came from
 Triangle · the game menu: draw, resign, claim the win when the opponent left, turn the board
 
 A pawn reaching the last rank asks which piece: Left and Right choose, Cross takes it.
@@ -32,7 +35,7 @@ Lichess forbids engine help in games played through its API, here as anywhere.
 
 ## The sign-in
 
-The token Lichess gives the console is kept in token.txt in the app's folder (/data/fruitbasket/apps/fruitchess/), in plain text, readable by anything on the console. It can only play games and handle challenges. Sign out on the phone deletes it and tells Lichess to revoke it; you can also revoke it at lichess.org/account/security. The sign-in page is plain HTTP on your home network and is only up while the Lichess account page is on screen. The token is never logged.
+The token Lichess gives the console is kept in token.txt in the app's folder (/data/fruitbasket/apps/fruitchess/), in plain text, readable by anything on the console. It can only play games and handle challenges. Sign out on the phone deletes it and tells Lichess to revoke it; you can also revoke it at lichess.org/account/security. The sign-in page is plain HTTP on your home network and is only up while the Settings tab is on screen. The token is never logged.
 
 ## Installing
 

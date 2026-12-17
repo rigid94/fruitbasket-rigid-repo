@@ -60,30 +60,29 @@ SHA256: 2bd7597d210888118ec5a6da130c13682944f60563a1a12597d900ec4af8bc67
 Readme: apps/freebies/README_e8b75b78.md
 
 Package: fruitchess
-Version: 0.1
-Date: 2026-12-16
-Name: Fruit Chess
+Version: 0.2
+Date: 2026-12-17
+Name: FruitChess
 Description: Play chess on Lichess against a friend or the computer, on the phone
 Depiction: Chess against a friend, or the computer, on the in-game phone: a FruitBasket app that plays on Lichess through its official Board API. The board is drawn on the phone and played with the controller.
  .
  The board as the app draws it (made by the drawing test on a PC, not a screenshot from the console).
  .
  Not made by, or affiliated with, Lichess or Chess.com.
-Changes: Chess on the in-game phone, played on Lichess through its official Board API.
- - Challenge a friend by Lichess username, or accept theirs. They can play from the Lichess site, the mobile app or their own phone in the game.
- - Practice against the computer, levels 1 to 8.
- - The board is drawn on the phone: D-pad moves, Cross picks up and puts down, Triangle opens the menu (draw, resign, claim the win, turn the board), Circle goes back.
- - 5 minutes a side and up, or days per move. Lichess does not allow faster games for apps like this.
- - Sign in from a phone or PC on the same network: the app shows the address. Nobody types a token on the console.
- Needs FruitBasket 0.3.0 and a free Lichess account for each player. Send install-fruitchess.elf to the console's ELF loader (port 9021).
- Not made by or affiliated with Lichess.
+Changes: - The app is now called FruitChess, one word.
+ - Three tabs, also on L1 / R1: Play (challenge a friend, challenges for you, your games), Practice (the computer) and Settings (your Lichess sign-in).
+ - Practice keeps its own time and color, apart from the ones you use with friends.
+ - An About page, at the top right of each tab.
+ - Circle on the board goes back to the tab you came from.
+ Updating keeps your sign-in and settings. Send install-fruitchess.elf to the console's ELF loader (port 9021), with GTA VI closed.
+ Needs FruitBasket 0.3.0 or newer and a free Lichess account for each player. Not made by or affiliated with Lichess.
 Author: rigid94
 Icon: apps/fruitchess/icon_c5058bf0cd11.bc7
 IconSHA256: c5058bf0cd1140d9569892345be0d2d75f8aeee64e2907b455415c223d0eeced
-Filename: apps/fruitchess/fruitchess_0.1_306a65d0.elf
-Size: 678512
-SHA256: 306a65d005e9fb30e51c2c1002a2acf5bf6ab87296d999af59111b50616ab874
-Readme: apps/fruitchess/README_6662fcf1.md
+Filename: apps/fruitchess/fruitchess_0.2_4f284ebe.elf
+Size: 777048
+SHA256: 4f284ebea06781c547a3b3b4a1583b0c2b51d11a5651e0e2218f68272d7485fc
+Readme: apps/fruitchess/README_9a15b7a8.md
 
 Package: fruitcord
 Version: 1.1
