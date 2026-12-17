@@ -152,6 +152,34 @@ Size: 606632
 SHA256: 05b9c31c8bb25f99b78051797ee5d7bbe3201706be42b8e3913150fd5c0282c2
 Readme: apps/fruitscape/README_f833eab0.md
 
+Package: fruitstats
+Version: 0.3
+Date: 2026-12-17
+Name: FruitStats
+Description: The PS5's temperatures, fan, memory and running payloads
+Depiction: A PS5 system monitor on GTA VI's phone, as a FruitBasket app. It only reads: it changes no setting and stops no payload.
+ .
+ - Now: CPU and chip temperature, fan, CPU load, game memory, graphics and CPU power.
+ - History: temperatures and fan over the last 10 minutes or hour. It starts over when the app restarts.
+ - Running: every payload, its memory and how long it has run. FruitBasket apps show their names.
+ - System: °C or °F, an optional heat alert (off by default), free space, uptime and firmware.
+ .
+ Needs FruitBasket 0.2.9 or later. Checked on firmware 13.60 only; a reading another firmware lacks shows "--".
+Changes: The PS5's temperatures, fan, memory and running payloads on the in-game phone. It only reads: it changes no setting and stops no payload.
+ - CPU and chip temperature, fan, CPU load, graphics and CPU power, updated while you look.
+ - A chart of the last 10 minutes or hour.
+ - Every running payload with its memory and run time. FruitBasket apps show their names.
+ - How much memory the game has reserved.
+ - Free space, uptime, °C or °F, and an optional heat alert (off by default).
+ Needs FruitBasket 0.2.9 or newer. Checked on firmware 13.60 only. Send install-fruitstats.elf to the console's ELF loader (port 9021) with the game closed.
+Author: rigid94
+Icon: apps/fruitstats/icon_b1996708adac.bc7
+IconSHA256: b1996708adac6b2d93c789b22b00de50ed2604d2d5987e9bd87a2ae702a1dae7
+Filename: apps/fruitstats/fruitstats_0.3_1682c902.elf
+Size: 610120
+SHA256: 1682c902a569b69ce2bb594873e4f51027993962ff168783f466a95689d3e8d0
+Readme: apps/fruitstats/README_27551a99.md
+
 Package: fruitsurf
 Version: 0.3
 Date: 2026-12-16
