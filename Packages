@@ -26,28 +26,6 @@ Size: 21641336
 SHA256: cbd99ddfe2109cdaf3e6791e84542dfa6de27ec4329e1983882d0f0568bb1257
 Readme: apps/digammarn/README_b24f6c2a.md
 
-Package: discord
-Version: 1.0
-Date: 2026-12-16
-Name: Fruitcord
-Description: Unofficial Discord client: a bot of yours reads and writes from the phone
-Depiction: An unofficial Discord client for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. It signs in as a Discord bot that you make. On the in-game phone you read the servers the bot is in, write and reply with the console keyboard, and get a toast in the game when someone writes to the bot or mentions it or you.
- .
- Fruitcord is not made by, endorsed by or connected to Discord Inc.
-Changes: Fruitcord 1.0, built for FruitBasket 0.3.0. It does what 0.9 does; if you have 0.9 there is nothing new to learn.
- - Read and write in the servers your bot is in, reply, react, open threads, view pictures, get toasts in the game
- - Voice channels with the controller's microphone: mute, soundboard, each person's volume for you, a row that takes you back to your call
- - A server's voice channels are listed first
- - Send the newest photo from the game's camera or the newest PS5 screenshot to a channel
- Fruitcord signs in as a Discord bot that you make, never as your own account. Setup is in the README.
-Author: rigid94
-Icon: apps/discord/icon_f21e269253b3.bc7
-IconSHA256: f21e269253b37fb20c00b8cb0eff85ee9edf9bd7a71a4aa992abe31737f95ac3
-Filename: apps/discord/discord_1.0_7896fea7.elf
-Size: 9582848
-SHA256: 7896fea7a17cbe17f338d9168c99e3fa93b6640b20178560cdf6bae05ae8b725
-Readme: apps/discord/README_3e509608.md
-
 Package: freebies
 Version: 0.1
 Date: 2026-12-16
