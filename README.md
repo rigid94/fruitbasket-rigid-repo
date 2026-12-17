@@ -1,6 +1,6 @@
 # fruitbasket-rigid-repo
 
-rigid94's apps for the phone in GTA VI, as a source for [FruitBasket](https://github.com/hadobedo/FruitBasket) on a
+rigid94's apps for the phone in GTA VI, and Digamma by Bentley734, as a source for [FruitBasket](https://github.com/hadobedo/FruitBasket) on a
 jailbroken PS5.
 
 ## Add it to FruitBasket
@@ -17,10 +17,11 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 
 | | package | app | what it does | license |
 | --- | --- | --- | --- | --- |
+| | `digammarn` | [Digamma RN](https://github.com/Bentley734/Digamma-RN) by Bentley734 | Plays Game Boy, GBC, GBA, NES, SNES and Genesis games you bring yourself. Experimental React Native edition; its name on the phone is Digamma | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/Fruitcord/main/icon.png" width="48" alt="Fruitcord icon"> | `discord` | [Fruitcord](https://github.com/rigid94/Fruitcord) | Unofficial Discord client. Signs in as a bot you make | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitFreebies/main/icon.png" width="48" alt="FruitFreebies icon"> | `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) | Free stuff near you, from Trash Nothing. Needs your own API key | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitChess/main/icon.png" width="48" alt="Fruit Chess icon"> | `fruitchess` | [Fruit Chess](https://github.com/rigid94/FruitChess) | Chess on Lichess, played with the controller | GPL-3.0 |
-| <img src="https://raw.githubusercontent.com/rigid94/FruitDabs/main/icon.png" width="48" alt="FruitDabs icon"> | `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) | Controls a Puffco Peak Pro over the PS5's Bluetooth. | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitDabs/main/icon.png" width="48" alt="FruitDabs icon"> | `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) | Controls a Puffco Peak Pro over the PS5's Bluetooth | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitScape/main/icon.png" width="48" alt="FruitScape icon"> | `fruitscape` | [FruitScape](https://github.com/rigid94/FruitScape) | Old School RuneScape: shows RuneLite from your own Windows PC, which runs a small host program | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitSurf/main/icon.png" width="48" alt="FruitSurf icon"> | `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) | Small web browser (NetSurf) with ad block and MP4 video. No JavaScript | GPL-2.0 engine with GPL-3.0 SDKs: see its README |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitTube/main/icon.png" width="48" alt="FruitTube icon"> | `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) | Unofficial YouTube player | GPL-3.0 |
@@ -28,6 +29,12 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 Each app's source is in its own repo, tagged per release.
 
 ## Screenshots
+
+### Digamma RN
+
+<img src="https://raw.githubusercontent.com/Bentley734/Digamma-RN/main/docs/library.png" width="256" alt="Digamma RN's library with its six systems, drawn on a PC">
+
+A preview drawn on a PC, from its own repo.
 
 ### Fruitcord
 
@@ -43,7 +50,7 @@ Each app's source is in its own repo, tagged per release.
 
 ### FruitDabs
 
-![The FruitDabs About page on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitDabs/main/docs/about.jpg)
+![FruitDabs' Home page on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitDabs/main/screenshot.jpg)
 
 ### FruitScape
 

@@ -1,4 +1,5 @@
 [
+ {"slug": "digammarn", "github": "Bentley734/Digamma-RN", "install": "install-digammarn.elf", "author": "Bentley734"},
  {"slug": "discord", "github": "rigid94/Fruitcord", "install": "fruitcord.elf", "author": "rigid94"},
  {"slug": "freebies", "github": "rigid94/FruitFreebies", "install": "install-freebies.elf", "author": "rigid94"},
  {"slug": "fruitchess", "github": "rigid94/FruitChess", "install": "install-fruitchess.elf", "author": "rigid94"},
