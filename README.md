@@ -32,9 +32,7 @@ Each app's source is in its own repo, tagged per release.
 
 ### Digamma RN
 
-<img src="https://raw.githubusercontent.com/Bentley734/Digamma-RN/main/docs/library.png" width="256" alt="Digamma RN's library with its six systems, drawn on a PC">
-
-A preview drawn on a PC, from its own repo.
+![Pokémon Yellow in Digamma RN on the phone in GTA VI](docs/digamma-rn.jpg)
 
 ### Fruitcord
 
