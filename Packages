@@ -107,6 +107,27 @@ Size: 678512
 SHA256: 306a65d005e9fb30e51c2c1002a2acf5bf6ab87296d999af59111b50616ab874
 Readme: apps/fruitchess/README_6662fcf1.md
 
+Package: fruitcord
+Version: 1.1
+Date: 2026-12-17
+Name: Fruitcord
+Description: Unofficial Discord client: a bot of yours reads and writes from the phone
+Depiction: An unofficial Discord client for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. It signs in as a Discord bot that you make. On the in-game phone you read the servers the bot is in, write and reply with the console keyboard, and get a toast in the game when someone writes to the bot or mentions it or you.
+ .
+ Fruitcord is not made by, endorsed by or connected to Discord Inc.
+Changes: Settings is now a tab, there is an About page, and Fruitcord has a new icon.
+ - Settings is the third tab: L1 and R1 reach it
+ - About, at the top right of every tab: the version, the source, the credits
+ - A new icon
+ - The package is now called fruitcord (it was discord). The first start moves your sign-in and settings over and removes the old app. The store lists it as a new app, so install it once from there
+Author: rigid94
+Icon: apps/fruitcord/icon_6028278a27c5.bc7
+IconSHA256: 6028278a27c5c611baede6c28e9ecc8e38eafc95b0b3d54a12a064eaa2b0faea
+Filename: apps/fruitcord/fruitcord_1.1_323ed85a.elf
+Size: 9632248
+SHA256: 323ed85a0ac4e93d07b62c5e3b8f5a4c0d6672ed4e01ea14bee9bbdff4e2231f
+Readme: apps/fruitcord/README_8ff36b1f.md
+
 Package: fruitdabs
 Version: 2.1
 Date: 2026-12-17
