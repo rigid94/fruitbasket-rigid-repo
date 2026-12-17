@@ -1,3 +1,31 @@
+Package: digammarn
+Version: 0.1.4
+Date: 2026-12-17
+Name: Digamma
+Description: Play six classic systems on iFruit with a React Native library and independent saves.
+Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, SNES and Genesis games on the iFruit phone. This edition pairs a React Native library with Digamma's native player. Choose from eight themes, matching splash screens and launcher icons.
+ .
+ Both editions appear as Digamma on iFruit. Each has its own ROM library, saves and Quick Resume. Choose different icons in Settings to tell them apart. Bring your own games.
+ .
+ Download Digamma v0.1.4 for FruitBasket 0.3.0. Browse 17 built-in controller options and your own PNGs in Settings. The preview changes as you scroll, and the volume bar shows your current level.
+ .
+ ...
+Changes: Preview controller skins in Settings before starting a game. Use Left and Right to browse the 17 built-in choices and your own PNGs. Cross advances to the next skin.
+ - The name on iFruit and in FruitBasket is now Digamma. Your library, saves, and settings stay in the same folder.
+ - Standard skins show the controls up close. Rayquaza SP shows the full lid and controls, and Plain shows “Screen only.”
+ - The counter shows your place in the list. If a custom PNG cannot be displayed, the preview flags it as invalid.
+ - All ten settings fit on one screen, with a volume bar beside the percentage.
+ Desktop renders of Digamma with fictional game names. The top row shows GBC Dandelion, Rayquaza SP and Atomic Purple.
+ Use FruitBasket 0.3.0. Close GTA VI and choose one download.
+ ...
+Author: Bentley734
+Icon: apps/digammarn/icon_385c76dac718.bc7
+IconSHA256: 385c76dac71833a92c78ab178432d15d5aef37729fd1d4632aebcec4b3cc74e0
+Filename: apps/digammarn/digammarn_0.1.4_cbd99ddf.elf
+Size: 21641336
+SHA256: cbd99ddfe2109cdaf3e6791e84542dfa6de27ec4329e1983882d0f0568bb1257
+Readme: apps/digammarn/README_b24f6c2a.md
+
 Package: discord
 Version: 1.0
 Date: 2026-12-16
@@ -80,29 +108,29 @@ SHA256: 306a65d005e9fb30e51c2c1002a2acf5bf6ab87296d999af59111b50616ab874
 Readme: apps/fruitchess/README_6662fcf1.md
 
 Package: fruitdabs
-Version: 1.1.1
-Date: 2026-12-16
+Version: 2.0
+Date: 2026-12-17
 Name: FruitDabs
-Description: Control a Puffco Peak Pro over the PS5's own Bluetooth. Based on puffco-ps5 by bennyshoes420
+Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth
 Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
  .
+ 2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures.
+ .
  Not affiliated with Puffco, Rockstar Games, Take-Two or Sony. "Puffco" and "Peak Pro" are named only to say what the app works with.
-Changes: Every text now stays inside its row.
- - The game neither cuts nor wraps a text, so a long value ran over its row's title: the status on the first tab most visibly. Long values are now cut with "..." to what their row leaves them (the device's name, profile names, names in the Puffcos in range list).
- - The status has the whole row, on up to two lines.
- - Settings: the lights line is two short lines, brightness and stealth, then the lantern and its color.
- - About page: shorter lines.
- - Device tab: the shortcuts line reads "L3 shortcuts: Square, Circle, X".
- Install: send install-fruitdabs.elf to the console's ELF loader (port 9021) with FruitBasket 0.3.0 or newer running. It replaces 1.1 and keeps your pairings.
- SHA-256 of install-fruitdabs.elf: c16e5f269954ad80be736d677700132f78a9c054d8125b240630c93444329f27
+Changes: 2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures.
+ - A new Bluetooth engine, Puffco link and simulator, all written for 2.0.
+ - Fixed a Puffco hanging up about 30 seconds after it connected, sometimes in the middle of a heat cycle. FruitDabs now gives it the Bluetooth timing it asks for, also when the request itself gets lost.
+ - Fixed a Puffco showing as out of reach after FruitDabs was updated or restarted. It reconnects right away.
+ - Fixed the first Start after pairing doing nothing. The Puffco was still in pairing mode, where it accepts Start and doesn't heat.
+ - When the PS5's Bluetooth is busy, it tries again every 2 seconds instead of every 5.
  ...
 Author: rigid94
-Icon: apps/fruitdabs/icon_0ca55c3d4042.bc7
-IconSHA256: 0ca55c3d4042bd864fb67a9ea7e6e5da87bac9dc43a2a124034508c7da62f209
-Filename: apps/fruitdabs/fruitdabs_1.1.1_0fa2177d.elf
-Size: 588216
-SHA256: 0fa2177d7cd3fc7557b1a7b66eb0ac545861528007d58f48ca87f28c232c77ff
-Readme: apps/fruitdabs/README_78153c4f.md
+Icon: apps/fruitdabs/icon_f21e4db0d128.bc7
+IconSHA256: f21e4db0d1286757872772ba5906e400e29558da722edb896b0c9fbdc93dc7a6
+Filename: apps/fruitdabs/fruitdabs_2.0_cfa331e5.elf
+Size: 2552312
+SHA256: cfa331e5add613d3cab2447dd70b3dbdb7cf6d8b69ba75ff4fcfc604dfa3511a
+Readme: apps/fruitdabs/README_14cab1aa.md
 
 Package: fruitscape
 Version: 0.1
