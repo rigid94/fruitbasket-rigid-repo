@@ -18,7 +18,7 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 | | package | app | what it does | license |
 | --- | --- | --- | --- | --- |
 | | `digammarn` | [Digamma RN](https://github.com/Bentley734/Digamma-RN) by Bentley734 | Plays Game Boy, GBC, GBA, NES, SNES and Genesis games you bring yourself. Experimental React Native edition; its name on the phone is Digamma | GPL-3.0 |
-| <img src="https://raw.githubusercontent.com/rigid94/Fruitcord/main/icon.png" width="48" alt="Fruitcord icon"> | `discord` | [Fruitcord](https://github.com/rigid94/Fruitcord) | Unofficial Discord client. Signs in as a bot you make | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/Fruitcord/main/icon.png" width="48" alt="Fruitcord icon"> | `fruitcord` | [Fruitcord](https://github.com/rigid94/Fruitcord) | Unofficial Discord client. Signs in as a bot you make | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitFreebies/main/icon.png" width="48" alt="FruitFreebies icon"> | `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) | Free stuff near you, from Trash Nothing. Needs your own API key | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitChess/main/icon.png" width="48" alt="Fruit Chess icon"> | `fruitchess` | [Fruit Chess](https://github.com/rigid94/FruitChess) | Chess on Lichess, played with the controller | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitDabs/main/icon.png" width="48" alt="FruitDabs icon"> | `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) | Controls a Puffco Peak Pro over the PS5's Bluetooth | GPL-3.0 |
