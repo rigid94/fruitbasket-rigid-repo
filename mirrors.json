@@ -5,6 +5,7 @@
  {"slug": "fruitcord", "github": "rigid94/Fruitcord", "install": "fruitcord.elf", "author": "rigid94"},
  {"slug": "fruitdabs", "github": "rigid94/FruitDabs", "install": "install-fruitdabs.elf", "author": "rigid94"},
  {"slug": "fruitscape", "github": "rigid94/FruitScape", "install": "install-fruitscape.elf", "author": "rigid94"},
+ {"slug": "fruitstats", "github": "rigid94/FruitStats", "install": "install-fruitstats.elf", "author": "rigid94"},
  {"slug": "fruitsurf", "github": "rigid94/FruitSurf", "install": "install-fruitsurf.elf", "author": "rigid94"},
  {"slug": "fruittube", "github": "rigid94/FruitTube", "install": "install-fruittube.elf", "author": "rigid94"}
 ]

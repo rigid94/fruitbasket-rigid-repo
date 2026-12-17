@@ -23,6 +23,7 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 | <img src="https://raw.githubusercontent.com/rigid94/FruitChess/main/icon.png" width="48" alt="FruitChess icon"> | `fruitchess` | [FruitChess](https://github.com/rigid94/FruitChess) | Chess on Lichess, played with the controller | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitDabs/main/icon.png" width="48" alt="FruitDabs icon"> | `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) | Controls a Puffco Peak Pro over the PS5's Bluetooth | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitScape/main/icon.png" width="48" alt="FruitScape icon"> | `fruitscape` | [FruitScape](https://github.com/rigid94/FruitScape) | Old School RuneScape: shows RuneLite from your own Windows PC, which runs a small host program | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitStats/main/icon.png" width="48" alt="FruitStats icon"> | `fruitstats` | [FruitStats](https://github.com/rigid94/FruitStats) | System monitor: temperatures, fan, load, game memory and running payloads. Read-only | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitSurf/main/icon.png" width="48" alt="FruitSurf icon"> | `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) | Small web browser (NetSurf) with ad block and MP4 video. No JavaScript | GPL-2.0 engine with GPL-3.0 SDKs: see its README |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitTube/main/icon.png" width="48" alt="FruitTube icon"> | `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) | Unofficial YouTube player | GPL-3.0 |
 
@@ -53,6 +54,10 @@ Each app's source is in its own repo, tagged per release.
 ### FruitScape
 
 ![Old School RuneScape in FruitScape on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitScape/main/docs/on-the-phone.jpg)
+
+### FruitStats
+
+![FruitStats on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitStats/main/screenshot.jpg)
 
 ### FruitSurf
 
