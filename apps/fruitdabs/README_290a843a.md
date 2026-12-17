@@ -2,7 +2,7 @@
 
 Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
 
-2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures.
+2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included.
 
 Not affiliated with Puffco, Rockstar Games, Take-Two or Sony. "Puffco" and "Peak Pro" are named only to say what the app works with.
 
@@ -31,8 +31,9 @@ Stats · Lifetime dabs, dabs a day, a chart of the last 14 days, today, streaks,
 - The heat screen: while the Puffco heats up, Home's picture becomes a dial that fills as the temperature climbs, with the temperature over it. At temperature it turns to vapor and counts the time down, and a cycle that runs to its end finishes with a burst. Cheers! shows as it comes up to temperature, Enjoy! at the end. While the app looks for a Puffco it shows a radar.
 - Behind the ring, across the whole screen: slow ribbons of light at rest, fire and embers that climb with the temperature while it heats, and at temperature clouds and waves coming off the ring, all in the light's colors.
 - Start goes out only when it is pressed alone, with Home on screen: a press that comes within a third of a second of another one is dropped, and the status says so. It isn't taken in the first second and a half after a Puffco connects either, when the press may have been meant for Scan. The page opens with the selector on the picture, where Cross does nothing.
-- When the Puffco reaches temperature the game shows a Ready to Dab notification and then Cheers!, with the phone open or put away (the PS5's own popup if FruitBasket's game notifications are off).
+- When the Puffco reaches temperature the game shows a Ready to Dab notification and 3 seconds later Cheers!, with the phone open or put away.
 - A battery at 15% or less gets one Time to charge it notification per discharge.
+- While the game hides its own display (watching the TV, or first-person inspect view), it would hold notifications back and play them all afterwards. They come as the PS5's own popup then, and also if FruitBasket's game notifications are off.
 - Scan opens Puffcos in Range at once: it says it is scanning, then lists the Puffcos it heard, the strongest signal first, with a row to scan again. Back out without picking and the app returns to the Puffco in use.
 - Emoji in a Puffco's name are drawn by the app, on Home and in Puffcos in Range: the game's fonts have none (they come out as boxes). A name shows its text, then up to four of its emoji after it, in the order they were typed. Profile names show their text only.
 - Rename This Puffco opens the PS5's keyboard and saves the name on the Puffco itself, up to 29 characters (fewer with emoji or accents). Not while it heats.
@@ -63,6 +64,13 @@ Status · Meaning / fix
 Logs, over FTP: /data/fruitbasket/apps/fruitdabs/fruitdabs.log (the app), bt.log beside it (every Bluetooth step and every device each scan heard) and /data/fruitbasket/phoned/phoned.log (FruitBasket).
 
 The pairing keys are kept in puffcos.txt in the app's folder, in plain text, readable by anything on the console.
+
+## What's new in 2.1
+
+- Notifications now show while you watch the in-game TV or look at something in first-person inspect view. The game hides its own notifications there, so FruitDabs uses the PS5's popup for as long as that lasts.
+- Fixed old notifications playing one after another when you left the TV.
+- Cheers! comes 3 seconds after Ready to Dab, so each gets its own notification.
+- The L3 + Square shortcut says Heating Up instead of Starting.
 
 ## What's new in 2.0
 

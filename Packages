@@ -108,29 +108,29 @@ SHA256: 306a65d005e9fb30e51c2c1002a2acf5bf6ab87296d999af59111b50616ab874
 Readme: apps/fruitchess/README_6662fcf1.md
 
 Package: fruitdabs
-Version: 2.0
+Version: 2.1
 Date: 2026-12-17
 Name: FruitDabs
 Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth
 Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
  .
- 2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures.
+ 2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included.
  .
  Not affiliated with Puffco, Rockstar Games, Take-Two or Sony. "Puffco" and "Peak Pro" are named only to say what the app works with.
-Changes: 2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures.
- - A new Bluetooth engine, Puffco link and simulator, all written for 2.0.
- - Fixed a Puffco hanging up about 30 seconds after it connected, sometimes in the middle of a heat cycle. FruitDabs now gives it the Bluetooth timing it asks for, also when the request itself gets lost.
- - Fixed a Puffco showing as out of reach after FruitDabs was updated or restarted. It reconnects right away.
- - Fixed the first Start after pairing doing nothing. The Puffco was still in pairing mode, where it accepts Start and doesn't heat.
- - When the PS5's Bluetooth is busy, it tries again every 2 seconds instead of every 5.
+Changes: Notifications now show up everywhere in the game, the TV and first-person inspect view included.
+ - Notifications now show while you watch the in-game TV or look at something in first-person inspect view. The game hides its own notifications there, so FruitDabs uses the PS5's popup for as long as that lasts.
+ - Fixed old notifications playing one after another when you left the TV.
+ - Cheers! comes 3 seconds after Ready to Dab, so each gets its own notification.
+ - The L3 + Square shortcut says Heating Up instead of Starting.
+ Everything new in 2.0, the rewrite with the new Bluetooth engine, is in the 2.0 notes. Coming from 1.x, each Puffco has to be paired once more. Coming from 2.0, your pairings are kept.
  ...
 Author: rigid94
 Icon: apps/fruitdabs/icon_f21e4db0d128.bc7
 IconSHA256: f21e4db0d1286757872772ba5906e400e29558da722edb896b0c9fbdc93dc7a6
-Filename: apps/fruitdabs/fruitdabs_2.0_cfa331e5.elf
-Size: 2552312
-SHA256: cfa331e5add613d3cab2447dd70b3dbdb7cf6d8b69ba75ff4fcfc604dfa3511a
-Readme: apps/fruitdabs/README_14cab1aa.md
+Filename: apps/fruitdabs/fruitdabs_2.1_375f9d0f.elf
+Size: 2552344
+SHA256: 375f9d0f00ebc9714108428ba8cbee972394d692e1f3e1fa99c6e5f6340c59f0
+Readme: apps/fruitdabs/README_290a843a.md
 
 Package: fruitscape
 Version: 0.1
