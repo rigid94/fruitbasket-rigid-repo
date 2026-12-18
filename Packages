@@ -216,3 +216,58 @@ Size: 5462192
 SHA256: cb1a50be12cf83cbe3b0740bb6c6efa1f43f95bf28d4f0c602bde039b29542c1
 Readme: apps/fruittube/README_038c340d.md
 
+Package: fruityfish
+Version: 0.5.0
+Date: 2026-12-18
+Name: FruityMusic
+Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
+Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
+ .
+ - Control the radio from the in-game phone (along with a home screen widget!)
+ - Plays the radio on your TV, the DualSense speaker, or both!
+ - Connect your Jellyfin and/or Plex servers, and add local music over FTP/USB! (more remote sources soon)
+ - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
+ - Controller delay for Bluetooth compensation etc.
+ - Separate volume control & output settings for on foot and in vehicles
+ - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
+Changes: FruityMusic 0.4.1 plus internet radio: Library > Internet radio plays stations from the Radio Browser directory on FruityMusic's own spot on the wheel, with Popular, Genres, Countries, Search and favourites. Previous / Next step through your favourites; picking a song or album goes back to your music.
+ This is rigid94's build of hadobedo/FruityMusic#1 until it ships in an official release. It updates both FruityMusic (0.5.0) and FruityMusic radio (0.4.0). Restart the game after updating.
+ Built on FruitBasket 0.3.3. install-fruitymusic.elf sha256 c7826036fd607662cc7fd30676a9576904bcd99859d09fde011b996ac12376af
+Author: Nicks_Works, internet radio by rigid94
+Icon: apps/fruityfish/icon_e355f1725a9f.bc7
+IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
+Depends: fruityfish_radio
+Filename: apps/fruityfish/fruityfish_0.5.0_db4dd628.elf
+Size: 1501784
+SHA256: db4dd628d33eda7e223e0b2f98362d5cbec0c879ed3c9b254e782c4feb310b0c
+Readme: apps/fruityfish/README_1a19a568.md
+
+Package: fruityfish_radio
+Version: 0.4.0
+Date: 2026-12-18
+Name: FruityMusic radio
+Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
+Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
+ .
+ - Control the radio from the in-game phone (along with a home screen widget!)
+ - Plays the radio on your TV, the DualSense speaker, or both!
+ - Connect your Jellyfin and/or Plex servers, and add local music over FTP/USB! (more remote sources soon)
+ - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
+ - Controller delay for Bluetooth compensation etc.
+ - Separate volume control & output settings for on foot and in vehicles
+ - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
+Changes: FruityMusic 0.4.1 plus internet radio: Library > Internet radio plays stations from the Radio Browser directory on FruityMusic's own spot on the wheel, with Popular, Genres, Countries, Search and favourites. Previous / Next step through your favourites; picking a song or album goes back to your music.
+ This is rigid94's build of hadobedo/FruityMusic#1 until it ships in an official release. It updates both FruityMusic (0.5.0) and FruityMusic radio (0.4.0). Restart the game after updating.
+ Built on FruitBasket 0.3.3. install-fruitymusic.elf sha256 c7826036fd607662cc7fd30676a9576904bcd99859d09fde011b996ac12376af
+Author: Nicks_Works, internet radio by rigid94
+Kind: payload
+Start: game
+Stop: clean
+Running: udp 9118
+Update: live
+Homepage: https://github.com/hadobedo/FruityMusic
+Filename: apps/fruityfish_radio/fruityfish_radio_0.4.0_349c67ff.elf
+Size: 3462392
+SHA256: 349c67ffa7bb5fe6dcf873bbe72a3b7ec233fa93e48d273f6ac5e3b17c456be8
+Readme: apps/fruityfish_radio/README_1a19a568.md
+
