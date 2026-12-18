@@ -1,5 +1,5 @@
 # Adds the latest GitHub release of each app in mirrors.json: hourly, or by hand (Actions > update > Run workflow).
-# repo.py is FruitBasket's own tool, pinned to v0.3.1. GitHub turns the schedule off after 60 days without a commit here.
+# repo.py is FruitBasket's own tool, pinned to v0.3.3. GitHub turns the schedule off after 60 days without a commit here.
 name: update
 on:
   schedule:
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4
         with:
           repository: hadobedo/FruitBasket
-          ref: 1dc09cfedf0e5194b8530b57f7919a0a6db1fe50   # v0.3.1
+          ref: 0c8a9ddfac64b8f23188441e62ca8ecd320bfde1   # v0.3.3
           path: .fruitbasket
           persist-credentials: false
           sparse-checkout: |

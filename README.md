@@ -20,9 +20,11 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 | | `digammarn` | [Digamma RN](https://github.com/Bentley734/Digamma-RN) by Bentley734 | Plays Game Boy, GBC, GBA, NES, SNES and Genesis games you bring yourself. Experimental React Native edition; its name on the phone is Digamma | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/Fruitcord/main/icon.png" width="48" alt="Fruitcord icon"> | `fruitcord` | [Fruitcord](https://github.com/rigid94/Fruitcord) | Unofficial Discord client. Signs in as a bot you make | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitFreebies/main/icon.png" width="48" alt="FruitFreebies icon"> | `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) | Free stuff near you, from Trash Nothing. Needs your own API key | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitChat/main/icon.png" width="48" alt="FruitChat icon"> | `fruitchat` | [FruitChat](https://github.com/rigid94/FruitChat) | Twitch: a channel's live video and chat, with toasts for subs, cheers and raids. No account needed | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitChess/main/icon.png" width="48" alt="FruitChess icon"> | `fruitchess` | [FruitChess](https://github.com/rigid94/FruitChess) | Chess on Lichess, played with the controller | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitDabs/main/icon.png" width="48" alt="FruitDabs icon"> | `fruitdabs` | [FruitDabs](https://github.com/rigid94/FruitDabs) | Controls a Puffco Peak Pro over the PS5's Bluetooth | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitScape/main/icon.png" width="48" alt="FruitScape icon"> | `fruitscape` | [FruitScape](https://github.com/rigid94/FruitScape) | Old School RuneScape: shows RuneLite from your own Windows PC, which runs a small host program | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitScores/main/icon.png" width="48" alt="FruitScores icon"> | `fruitscores` | [FruitScores](https://github.com/rigid94/FruitScores) | Live scores for the teams you follow, with a toast and a buzz when they score | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitStats/main/icon.png" width="48" alt="FruitStats icon"> | `fruitstats` | [FruitStats](https://github.com/rigid94/FruitStats) | System monitor: temperatures, fan, load, game memory and running payloads. Read-only | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitSurf/main/icon.png" width="48" alt="FruitSurf icon"> | `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) | Small web browser (NetSurf) with ad block and MP4 video. No JavaScript | GPL-2.0 engine with GPL-3.0 SDKs: see its README |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitTube/main/icon.png" width="48" alt="FruitTube icon"> | `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) | Unofficial YouTube player | GPL-3.0 |
@@ -42,6 +44,10 @@ Each app's source is in its own repo, tagged per release.
 ### FruitFreebies
 
 ![FruitFreebies' Settings page on the phone in GTA VI](https://raw.githubusercontent.com/rigid94/FruitFreebies/main/docs/settings.jpg)
+
+### FruitChat
+
+![FruitChat on the phone in GTA VI: a live stream with its chat under it](https://raw.githubusercontent.com/rigid94/FruitChat/main/screenshot.jpg)
 
 ### FruitChess
 
