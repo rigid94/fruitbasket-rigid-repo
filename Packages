@@ -217,7 +217,7 @@ SHA256: cb1a50be12cf83cbe3b0740bb6c6efa1f43f95bf28d4f0c602bde039b29542c1
 Readme: apps/fruittube/README_038c340d.md
 
 Package: fruityfish
-Version: 0.5.0
+Version: 0.5.1
 Date: 2026-12-18
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
@@ -230,20 +230,21 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: FruityMusic 0.4.1 plus internet radio: Library > Internet radio plays stations from the Radio Browser directory on FruityMusic's own spot on the wheel, with Popular, Genres, Countries, Search and favourites. Previous / Next step through your favourites; picking a song or album goes back to your music.
- This is rigid94's build of hadobedo/FruityMusic#1 until it ships in an official release. It updates both FruityMusic (0.5.0) and FruityMusic radio (0.4.0). Restart the game after updating.
- Built on FruitBasket 0.3.3. install-fruitymusic.elf sha256 c7826036fd607662cc7fd30676a9576904bcd99859d09fde011b996ac12376af
+Changes: Fixes the game crashing when a car's radio goes to FruityMusic's station (FruitBasket#15). This also happens on the official 0.4.1, with or without internet radio.
+ FruityMusic put each chunk of music into the game with one copy call, and that call can stall and then write past the end of what it's given. Here that meant past the car stream's buffer and into the game's decoder. Every copy into the game is now split into page-sized pieces, and the music goes into the game's buffers through its page tables. Tested on a PS5: the car radio now plays FruityMusic's station with no crash.
+ Also: an internet station picked while nobody hears it no longer sits on "Connecting".
+ ...
 Author: Nicks_Works, internet radio by rigid94
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.5.0_db4dd628.elf
+Filename: apps/fruityfish/fruityfish_0.5.1_06e4b243.elf
 Size: 1501784
-SHA256: db4dd628d33eda7e223e0b2f98362d5cbec0c879ed3c9b254e782c4feb310b0c
+SHA256: 06e4b243015ed1d2a78b3b2b00f2a367bab50cb19ddf904c5396f53611e00cf6
 Readme: apps/fruityfish/README_1a19a568.md
 
 Package: fruityfish_radio
-Version: 0.4.0
+Version: 0.4.1
 Date: 2026-12-18
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
@@ -256,9 +257,10 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: FruityMusic 0.4.1 plus internet radio: Library > Internet radio plays stations from the Radio Browser directory on FruityMusic's own spot on the wheel, with Popular, Genres, Countries, Search and favourites. Previous / Next step through your favourites; picking a song or album goes back to your music.
- This is rigid94's build of hadobedo/FruityMusic#1 until it ships in an official release. It updates both FruityMusic (0.5.0) and FruityMusic radio (0.4.0). Restart the game after updating.
- Built on FruitBasket 0.3.3. install-fruitymusic.elf sha256 c7826036fd607662cc7fd30676a9576904bcd99859d09fde011b996ac12376af
+Changes: Fixes the game crashing when a car's radio goes to FruityMusic's station (FruitBasket#15). This also happens on the official 0.4.1, with or without internet radio.
+ FruityMusic put each chunk of music into the game with one copy call, and that call can stall and then write past the end of what it's given. Here that meant past the car stream's buffer and into the game's decoder. Every copy into the game is now split into page-sized pieces, and the music goes into the game's buffers through its page tables. Tested on a PS5: the car radio now plays FruityMusic's station with no crash.
+ Also: an internet station picked while nobody hears it no longer sits on "Connecting".
+ ...
 Author: Nicks_Works, internet radio by rigid94
 Kind: payload
 Start: game
@@ -266,8 +268,8 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.4.0_349c67ff.elf
-Size: 3462392
-SHA256: 349c67ffa7bb5fe6dcf873bbe72a3b7ec233fa93e48d273f6ac5e3b17c456be8
+Filename: apps/fruityfish_radio/fruityfish_radio_0.4.1_e8ba06b4.elf
+Size: 3463400
+SHA256: e8ba06b49ce8344eee57a360174b5bccc19cdfcf45ece085ea8ee981dbcb6f54
 Readme: apps/fruityfish_radio/README_1a19a568.md
 
