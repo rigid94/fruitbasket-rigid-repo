@@ -237,6 +237,28 @@ Size: 5462192
 SHA256: cb1a50be12cf83cbe3b0740bb6c6efa1f43f95bf28d4f0c602bde039b29542c1
 Readme: apps/fruittube/README_038c340d.md
 
+Package: fruitweather
+Version: 0.1.1
+Date: 2026-12-18
+Name: FruitWeather
+Description: Forecast, rain radar and storm alerts from the National Weather Service. Unofficial.
+Depiction: The forecast, rain radar and storm alerts on the GTA VI phone, as a FruitBasket app.
+ .
+ > Don't rely on FruitWeather as your only warning. It works only while GTA VI and the app are running, and alerts can > arrive late or not at all. Keep phone emergency alerts or a NOAA Weather Radio on.
+Changes: The forecast, rain radar and storm alerts on the GTA VI phone. Built on FruitBasket 0.3.3.
+ - Now, Forecast, Radar, Alerts: current conditions, 24 hours with a chart or 7 days, the last hour of radar on a drawn map (three zooms), and every active alert with its full text.
+ - Toasts for warnings (and tornado and severe thunderstorm watches, by default) whose area comes within 5 miles of your first place, checked every minute while the game runs.
+ - US data from the National Weather Service; outside the US the forecast is Open-Meteo's, and Radar and Alerts say they cover the US only.
+ - Places are typed in and kept only on the console. No IP location.
+ ...
+Author: rigid94
+Icon: apps/fruitweather/icon_e92da861b83b.bc7
+IconSHA256: e92da861b83b66f6e4d00f49317929e7f689fa1cb8d2168abac4bc1c5c2d45b4
+Filename: apps/fruitweather/fruitweather_0.1.1_57e9e1f8.elf
+Size: 4478712
+SHA256: 57e9e1f86c3d906937fd6e8970b34d825a78c9e11e6a900ee6342d40ddc11fbc
+Readme: apps/fruitweather/README_17448280.md
+
 Package: fruityfish
 Version: 0.5.2
 Date: 2026-12-18
