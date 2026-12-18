@@ -30,6 +30,7 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 | <img src="https://raw.githubusercontent.com/rigid94/FruitStats/main/icon.png" width="48" alt="FruitStats icon"> | `fruitstats` | [FruitStats](https://github.com/rigid94/FruitStats) | System monitor: temperatures, fan, load, game memory and running payloads. Read-only | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitSurf/main/icon.png" width="48" alt="FruitSurf icon"> | `fruitsurf` | [FruitSurf](https://github.com/rigid94/FruitSurf) | Small web browser (NetSurf) with ad block and MP4 video. No JavaScript | GPL-2.0 engine with GPL-3.0 SDKs: see its README |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitTube/main/icon.png" width="48" alt="FruitTube icon"> | `fruittube` | [FruitTube](https://github.com/rigid94/FruitTube) | Unofficial YouTube player | GPL-3.0 |
+| <img src="https://raw.githubusercontent.com/rigid94/FruitWeather/main/icon.png" width="48" alt="FruitWeather icon"> | `fruitweather` | [FruitWeather](https://github.com/rigid94/FruitWeather) | Forecast, rain radar and storm alerts, with a toast when a warning comes for your place. NWS in the US, Open-Meteo abroad. Not to be your only warning | GPL-3.0 |
 
 Each app's source is in its own repo, tagged per release.
 
