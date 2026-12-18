@@ -124,7 +124,7 @@ Empty files in the app's folder make it do things once, for testing: retry (sign
 
 Fruitcord builds against the SDK in FruitBasket's source. Clone it next to this folder:
 
-git clone --branch v0.3.0 https://github.com/hadobedo/FruitBasket
+git clone --branch v0.3.3 https://github.com/hadobedo/FruitBasket
 
 (or point FRUITBASKET at a clone somewhere else). Then build.ps1 (Windows, Docker Desktop) or make inside the image from Dockerfile: make builds build/fruitcord.elf, make release the installer (make dist names it fruitcord.elf, the file attached to a release), make test the PC tests (a fake Discord on 127.0.0.1, no bot needed), make live the checks against Discord's real servers that need no token (TLS and certificates).
 

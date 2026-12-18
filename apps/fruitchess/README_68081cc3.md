@@ -43,7 +43,7 @@ Send install-fruitchess.elf from the latest release to the console's ELF loader 
 
 ## Building
 
-Needs Docker and FruitBasket's source (v0.3.0) next to this folder as ..\FruitBasket, or FRUITBASKET set to it.
+Needs Docker and FruitBasket's source (v0.3.3) next to this folder as ..\FruitBasket, or FRUITBASKET set to it.
 
 The tests run the whole app on the PC against a fake Lichess (tests/fake_lichess.c): the rules (perft counts), the board's picture, the streams, challenges both ways, moves with the controller, promotion, the menu, sign-in and sign-out.
 

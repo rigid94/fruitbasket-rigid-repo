@@ -27,8 +27,8 @@ SHA256: cbd99ddfe2109cdaf3e6791e84542dfa6de27ec4329e1983882d0f0568bb1257
 Readme: apps/digammarn/README_b24f6c2a.md
 
 Package: freebies
-Version: 0.1
-Date: 2026-12-16
+Version: 0.1.1
+Date: 2026-12-18
 Name: FruitFreebies
 Description: Free stuff near you from Trash Nothing, with alerts for new listings
 Depiction: Free stuff near you on the GTA VI phone, for FruitBasket on a PS5.
@@ -43,25 +43,33 @@ Depiction: Free stuff near you on the GTA VI phone, for FruitBasket on a PS5.
  - Alerts for new listings, for everything or only for words you choose
  .
  ...
-Changes: Free stuff near you, on the phone in GTA VI.
- - Items people are giving away around your US ZIP code, newest first
- - Choose 5, 10, 25 or 50 miles
- - Search, photos, descriptions, and how far away each item is
- - Open a listing in the PS5's browser to reply to it
- - Alerts while you play when something new is listed, for everything or only for words you choose
- You need your own free API key from trashnothing.com/app/developer: enter it in Settings with your ZIP code, then Refresh.
- Needs FruitBasket 0.2.9 or newer. Not made by Trash Nothing.
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
 Author: rigid94
 Icon: apps/freebies/icon_ddfbab30d684.bc7
 IconSHA256: ddfbab30d6843945b797bdcc0d7c3c37afb60453ceec66774f2996398cf01589
-Filename: apps/freebies/freebies_0.1_2bd7597d.elf
+Filename: apps/freebies/freebies_0.1.1_8c939c64.elf
 Size: 1216832
-SHA256: 2bd7597d210888118ec5a6da130c13682944f60563a1a12597d900ec4af8bc67
-Readme: apps/freebies/README_e8b75b78.md
+SHA256: 8c939c64613408a806dd5b7ecc6e86579508a1ce688775e9c4afc25f62a88c22
+Readme: apps/freebies/README_ec9880dd.md
+
+Package: fruitchat
+Version: 0.5.2
+Date: 2026-12-18
+Name: FruitChat
+Description: Watch Twitch and read its chat on the phone, with alerts for subs, bits, raids and mentions
+Depiction: Twitch on the GTA VI phone: a channel's live video with its chat under it, and a toast in the game when somebody subscribes, cheers, raids or says your name. No Twitch account is needed. For a jailbroken PS5 with FruitBasket 0.3.0 or later. It is not made by or connected to Twitch.
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Author: rigid94
+Icon: apps/fruitchat/icon_492f1cdc44c0.bc7
+IconSHA256: 492f1cdc44c0fa58936e5ab46ff2c8ef7031bc95ca2059ac7f3e86827dccb40c
+Filename: apps/fruitchat/fruitchat_0.5.2_a9d5b9d1.elf
+Size: 8799784
+SHA256: a9d5b9d14cb742ee0a6a0559a4992e5eb6519f42a57c1dcd6b2a3fcf986b83c6
+Readme: apps/fruitchat/README_0db55f22.md
 
 Package: fruitchess
-Version: 0.2
-Date: 2026-12-17
+Version: 0.2.1
+Date: 2026-12-18
 Name: FruitChess
 Description: Play chess on Lichess against a friend or the computer, on the phone
 Depiction: Chess against a friend, or the computer, on the in-game phone: a FruitBasket app that plays on Lichess through its official Board API. The board is drawn on the phone and played with the controller.
@@ -69,45 +77,35 @@ Depiction: Chess against a friend, or the computer, on the in-game phone: a Frui
  The board as the app draws it (made by the drawing test on a PC, not a screenshot from the console).
  .
  Not made by, or affiliated with, Lichess or Chess.com.
-Changes: - The app is now called FruitChess, one word.
- - Three tabs, also on L1 / R1: Play (challenge a friend, challenges for you, your games), Practice (the computer) and Settings (your Lichess sign-in).
- - Practice keeps its own time and color, apart from the ones you use with friends.
- - An About page, at the top right of each tab.
- - Circle on the board goes back to the tab you came from.
- Updating keeps your sign-in and settings. Send install-fruitchess.elf to the console's ELF loader (port 9021), with GTA VI closed.
- Needs FruitBasket 0.3.0 or newer and a free Lichess account for each player. Not made by or affiliated with Lichess.
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
 Author: rigid94
 Icon: apps/fruitchess/icon_c5058bf0cd11.bc7
 IconSHA256: c5058bf0cd1140d9569892345be0d2d75f8aeee64e2907b455415c223d0eeced
-Filename: apps/fruitchess/fruitchess_0.2_4f284ebe.elf
-Size: 777048
-SHA256: 4f284ebea06781c547a3b3b4a1583b0c2b51d11a5651e0e2218f68272d7485fc
-Readme: apps/fruitchess/README_9a15b7a8.md
+Filename: apps/fruitchess/fruitchess_0.2.1_b0ae7f5b.elf
+Size: 793248
+SHA256: b0ae7f5b337dcfc53d24f1a1576766b2e0fd9d1453235aa7016a6fdc0845f017
+Readme: apps/fruitchess/README_68081cc3.md
 
 Package: fruitcord
-Version: 1.1
-Date: 2026-12-17
+Version: 1.1.1
+Date: 2026-12-18
 Name: Fruitcord
 Description: Unofficial Discord client: a bot of yours reads and writes from the phone
 Depiction: An unofficial Discord client for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. It signs in as a Discord bot that you make. On the in-game phone you read the servers the bot is in, write and reply with the console keyboard, and get a toast in the game when someone writes to the bot or mentions it or you.
  .
  Fruitcord is not made by, endorsed by or connected to Discord Inc.
-Changes: Settings is now a tab, there is an About page, and Fruitcord has a new icon.
- - Settings is the third tab: L1 and R1 reach it
- - About, at the top right of every tab: the version, the source, the credits
- - A new icon
- - The package is now called fruitcord (it was discord). The first start moves your sign-in and settings over and removes the old app. The store lists it as a new app, so install it once from there
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
 Author: rigid94
 Icon: apps/fruitcord/icon_6028278a27c5.bc7
 IconSHA256: 6028278a27c5c611baede6c28e9ecc8e38eafc95b0b3d54a12a064eaa2b0faea
-Filename: apps/fruitcord/fruitcord_1.1_323ed85a.elf
+Filename: apps/fruitcord/fruitcord_1.1.1_163b0e9b.elf
 Size: 9632248
-SHA256: 323ed85a0ac4e93d07b62c5e3b8f5a4c0d6672ed4e01ea14bee9bbdff4e2231f
-Readme: apps/fruitcord/README_8ff36b1f.md
+SHA256: 163b0e9b681ac1ee0ad6edf9cb602f9f7fd6810e42f62dfcbf73410801caa6f0
+Readme: apps/fruitcord/README_cbfa2a16.md
 
 Package: fruitdabs
-Version: 2.1
-Date: 2026-12-17
+Version: 2.1.1
+Date: 2026-12-18
 Name: FruitDabs
 Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth
 Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
@@ -115,46 +113,52 @@ Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailb
  2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included.
  .
  Not affiliated with Puffco, Rockstar Games, Take-Two or Sony. "Puffco" and "Peak Pro" are named only to say what the app works with.
-Changes: Notifications now show up everywhere in the game, the TV and first-person inspect view included.
- - Notifications now show while you watch the in-game TV or look at something in first-person inspect view. The game hides its own notifications there, so FruitDabs uses the PS5's popup for as long as that lasts.
- - Fixed old notifications playing one after another when you left the TV.
- - Cheers! comes 3 seconds after Ready to Dab, so each gets its own notification.
- - The L3 + Square shortcut says Heating Up instead of Starting.
- Everything new in 2.0, the rewrite with the new Bluetooth engine, is in the 2.0 notes. Coming from 1.x, each Puffco has to be paired once more. Coming from 2.0, your pairings are kept.
- ...
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
 Author: rigid94
 Icon: apps/fruitdabs/icon_f21e4db0d128.bc7
 IconSHA256: f21e4db0d1286757872772ba5906e400e29558da722edb896b0c9fbdc93dc7a6
-Filename: apps/fruitdabs/fruitdabs_2.1_375f9d0f.elf
+Filename: apps/fruitdabs/fruitdabs_2.1.1_4aa5e8db.elf
 Size: 2552344
-SHA256: 375f9d0f00ebc9714108428ba8cbee972394d692e1f3e1fa99c6e5f6340c59f0
-Readme: apps/fruitdabs/README_290a843a.md
+SHA256: 4aa5e8dbf5f7ef4c5114321d7f789b7d8f6c765743e33669c422fe66c49b3337
+Readme: apps/fruitdabs/README_90651d38.md
 
 Package: fruitscape
-Version: 0.1
-Date: 2026-12-16
+Version: 0.1.1
+Date: 2026-12-18
 Name: FruitScape
 Description: Old School RuneScape on the phone: your RuneLite window, streamed from your PC
 Depiction: FruitScape shows the RuneLite window of your own PC on the phone and sends the pointer, clicks and a few keys back.
  RuneLite itself stays on the PC: run FruitScape Host there (it comes with the app, see its GitHub page) and pair the console once with the code it shows.
  For your home network. Not made by or connected to Jagex or RuneLite.
-Changes: Old School RuneScape on the in-game phone. RuneLite keeps running on your own PC; FruitScape shows it on the phone and sends your pointer and clicks back.
- - Fills the upright phone: the scene and chat box on top, the map and side panel below. R3 shows the whole game sideways.
- - D-pad moves the pointer, Cross clicks, Square right-clicks, L1 / R1 zoom, L2 / R2 are the mouse wheel, Triangle opens the menu (typing, Enter, Escape, picture quality).
- - Pairs once with a 6-digit code, then connects by itself.
- - Works with RuneLite started from the Jagex Launcher, and with Stretched Mode on.
- ...
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
 Author: rigid94
 Icon: apps/fruitscape/icon_14ce20c8ce60.bc7
 IconSHA256: 14ce20c8ce607aad3e74ae7a6b34a438b079de4e601de8f4ff24cb380c93a0f0
-Filename: apps/fruitscape/fruitscape_0.1_05b9c31c.elf
-Size: 606632
-SHA256: 05b9c31c8bb25f99b78051797ee5d7bbe3201706be42b8e3913150fd5c0282c2
-Readme: apps/fruitscape/README_f833eab0.md
+Filename: apps/fruitscape/fruitscape_0.1.1_8b854fdd.elf
+Size: 606440
+SHA256: 8b854fdd161267c057982de9db11f9e81da7592a8409308eb5d3b91050edb635
+Readme: apps/fruitscape/README_b1aae00e.md
+
+Package: fruitscores
+Version: 0.4.2
+Date: 2026-12-18
+Name: FruitScores
+Description: Live scores, with a toast and a buzz when your team scores. Unofficial.
+Depiction: Live sports scores on the GTA VI in-game phone, for FruitBasket on a PS5. Follow up to 20 teams. When one of them scores, the game shows a toast and the controller can buzz, with the phone put away too. Any other game can be picked for alerts as well.
+ .
+ Leagues: NFL, NBA, MLB, NHL, WNBA, college football, men's college basketball, Premier League, MLS, La Liga, Bundesliga, Serie A, Ligue 1, Liga MX, Champions League.
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Author: rigid94
+Icon: apps/fruitscores/icon_e34a73ab7c76.bc7
+IconSHA256: e34a73ab7c76ca3316bc11280ab1164276c9a3167bf887dbdd2db7314785b31f
+Filename: apps/fruitscores/fruitscores_0.4.2_0ca48f89.elf
+Size: 1379768
+SHA256: 0ca48f89b35a95ab30b8f8d064067a64d9d0e2ff949f68b02f8d50076b4fdb26
+Readme: apps/fruitscores/README_89c74c6e.md
 
 Package: fruitstats
-Version: 0.3
-Date: 2026-12-17
+Version: 0.3.1
+Date: 2026-12-18
 Name: FruitStats
 Description: The PS5's temperatures, fan, memory and running payloads
 Depiction: A PS5 system monitor on GTA VI's phone, as a FruitBasket app. It only reads: it changes no setting and stops no payload.
@@ -165,24 +169,18 @@ Depiction: A PS5 system monitor on GTA VI's phone, as a FruitBasket app. It only
  - System: °C or °F, an optional heat alert (off by default), free space, uptime and firmware.
  .
  Needs FruitBasket 0.2.9 or later. Checked on firmware 13.60 only; a reading another firmware lacks shows "--".
-Changes: The PS5's temperatures, fan, memory and running payloads on the in-game phone. It only reads: it changes no setting and stops no payload.
- - CPU and chip temperature, fan, CPU load, graphics and CPU power, updated while you look.
- - A chart of the last 10 minutes or hour.
- - Every running payload with its memory and run time. FruitBasket apps show their names.
- - How much memory the game has reserved.
- - Free space, uptime, °C or °F, and an optional heat alert (off by default).
- Needs FruitBasket 0.2.9 or newer. Checked on firmware 13.60 only. Send install-fruitstats.elf to the console's ELF loader (port 9021) with the game closed.
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
 Author: rigid94
 Icon: apps/fruitstats/icon_b1996708adac.bc7
 IconSHA256: b1996708adac6b2d93c789b22b00de50ed2604d2d5987e9bd87a2ae702a1dae7
-Filename: apps/fruitstats/fruitstats_0.3_1682c902.elf
+Filename: apps/fruitstats/fruitstats_0.3.1_80b43c6c.elf
 Size: 610120
-SHA256: 1682c902a569b69ce2bb594873e4f51027993962ff168783f466a95689d3e8d0
-Readme: apps/fruitstats/README_27551a99.md
+SHA256: 80b43c6cfa5a9aceab09c98ff477466559df27abdd19cdf24593676249781f85
+Readme: apps/fruitstats/README_c9343661.md
 
 Package: fruitsurf
-Version: 0.3
-Date: 2026-12-16
+Version: 0.3.1
+Date: 2026-12-18
 Name: FruitSurf
 Description: A small web browser with ad block and MP4 video
 Depiction: A small web browser for the in-game phone in GTA VI, with an ad block and MP4 video: a FruitBasket app for a jailbroken PS5. Pages are drawn by NetSurf 3.11 on the console itself and steered with the controller.
@@ -190,25 +188,18 @@ Depiction: A small web browser for the in-game phone in GTA VI, with an ad block
  A screenshot from the PS5.
  .
  Not made by or affiliated with the NetSurf project.
-Changes: A small web browser on the in-game phone, drawn by NetSurf 3.11 and steered with the controller.
- - Text, pictures, links and forms: Wikipedia, DuckDuckGo's HTML search, Hacker News, CNN Lite, NPR Text. No JavaScript, so YouTube, X and the new Reddit don't work.
- - Ad block: about 90,000 ad and tracker hosts refused.
- - MP4 video (H.264 + AAC) from a direct link or a page's video tag. Plays on a PS5; its sound there is not confirmed yet.
- - D-pad moves the pointer, Cross clicks, Triangle opens the keyboard, L1 / R1 page, Square goes back.
- Don't sign in to anything important: connections are encrypted, but the app can't check who the server is.
- Needs FruitBasket 0.3.0 or newer. Send install-fruitsurf.elf to the console's ELF loader (port 9021) with the game closed.
- ...
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
 Author: rigid94
 Icon: apps/fruitsurf/icon_50aa04cf68d0.bc7
 IconSHA256: 50aa04cf68d0b34a8b4a606cbf310b22192c48306f9d6f276d9a528e7e30bac5
-Filename: apps/fruitsurf/fruitsurf_0.3_9a3df0bb.elf
-Size: 14694672
-SHA256: 9a3df0bb12e69923d6ceb4a60e3447afa92eee9cd619f2e609869b402e8d2d0b
-Readme: apps/fruitsurf/README_665560a1.md
+Filename: apps/fruitsurf/fruitsurf_0.3.1_b0816b96.elf
+Size: 14694480
+SHA256: b0816b964b6aec16be95494f8bf793b76e24b9b47bfe69a6eeff12faae1f23d2
+Readme: apps/fruitsurf/README_2e31ff81.md
 
 Package: fruittube
-Version: 1.0
-Date: 2026-12-16
+Version: 1.0.1
+Date: 2026-12-18
 Name: FruitTube
 Description: Anonymous YouTube on the phone screen, with SponsorBlock skipping
 Depiction: An unofficial YouTube player for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. Search or open Trending on the in-game phone, pick a video, and it plays on the phone's screen with the sound through the TV. Live broadcasts play too.
@@ -216,20 +207,12 @@ Depiction: An unofficial YouTube player for the phone in GTA VI, built as a Frui
  FruitTube is not made by, endorsed by or connected to YouTube, Google, Rockstar, Take-Two or SponsorBlock.
  .
  It intentionally has no Google login and no YouTube API key. Search and the video streams come through the configured Invidious-compatible proxy; SponsorBlock data comes from SponsorBlock's public API. Videos play on the phone's own screen. Nothing opens the PS5 browser.
-Changes: YouTube on the phone's own screen, no sign-in. Now built with the FruitBasket 0.3.0 SDK.
- - Search with the PS5 keyboard, or open Trending
- - Videos play on the phone at 240p with sound through the TV
- - Live broadcasts play too, about 15 seconds behind
- - Play / Pause, seek 10 seconds at a time, and a Volume row
- - Sponsor sections marked on SponsorBlock are skipped (you can turn that off)
- - If the phone closes during a cutscene or a call, reopen FruitTube and the video carries on
- New in 1.0: rebuilt and tested on FruitBasket 0.3.0, and a live video no longer shows an error line under its controls.
- Needs FruitBasket 0.2.9 or newer. Search and video come through a public Invidious instance; you can point the app at your own in proxy.txt.
+Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
 Author: rigid94
 Icon: apps/fruittube/icon_cd63f4b86952.bc7
 IconSHA256: cd63f4b86952634cef9677e57830f36e4b535ec59896c716e858c6cbf542d24a
-Filename: apps/fruittube/fruittube_1.0_c9ff4963.elf
-Size: 5462384
-SHA256: c9ff4963d705b777a32c38f6f2707d6d09fe4d295ff40e555a2d35588d106002
-Readme: apps/fruittube/README_753b79d6.md
+Filename: apps/fruittube/fruittube_1.0.1_cb1a50be.elf
+Size: 5462192
+SHA256: cb1a50be12cf83cbe3b0740bb6c6efa1f43f95bf28d4f0c602bde039b29542c1
+Readme: apps/fruittube/README_038c340d.md
 
