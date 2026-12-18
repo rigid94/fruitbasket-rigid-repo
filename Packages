@@ -122,6 +122,27 @@ Size: 2552344
 SHA256: 4aa5e8dbf5f7ef4c5114321d7f789b7d8f6c765743e33669c422fe66c49b3337
 Readme: apps/fruitdabs/README_90651d38.md
 
+Package: fruitdoom
+Version: 0.1
+Date: 2026-12-18
+Name: FruitDoom
+Description: Doom on the phone, with the free Freedoom levels
+Depiction: FruitDoom plays Doom on the phone: the classic engine (Chocolate Doom by way of doomgeneric) with Freedoom: Phase 1, four free episodes and 36 levels, sound effects and music.
+ D-pad to move and turn, Cross to fire, Square to open doors, L1 / R1 to step aside. GTA does not pause while you play.
+ Got a WAD you own? Copy it to /data/fruitbasket/apps/fruitdoom/wads/ and choose it on the start screen.
+ Unofficial. Not made by or connected to id Software, ZeniMax or Rockstar Games.
+Changes: First release. Doom on the GTA VI phone with Freedoom: Phase 1 (36 levels, sound and music). Built against FruitBasket v0.3.3.
+ Install: send install-fruitdoom.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or add it from a FruitBasket source.
+ sha256 3c18c44e679be0b172bef5ebbe0304c60979f3b2d4ab52fa1cfb8ac8ed7b237e
+ Unofficial. Not made by or connected to id Software, ZeniMax, Bethesda or Rockstar Games. The Freedoom project does not endorse this app.
+Author: rigid94
+Icon: apps/fruitdoom/icon_624bc6011a99.bc7
+IconSHA256: 624bc6011a997f3ab988eac503af3ea5280accfc0b689daa76662fb729bc06cd
+Filename: apps/fruitdoom/fruitdoom_0.1_a842a03f.elf
+Size: 11455688
+SHA256: a842a03f5fcc74a5f63d2395d50088a606b43187b1d7e8be0004ce1cd94d51c3
+Readme: apps/fruitdoom/README_00d4b1b7.md
+
 Package: fruitscape
 Version: 0.1.1
 Date: 2026-12-18
