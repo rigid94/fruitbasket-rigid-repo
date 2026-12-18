@@ -6,6 +6,7 @@
  {"slug": "fruitchat", "github": "rigid94/FruitChat", "install": "install-fruitchat.elf", "author": "rigid94"},
  {"slug": "fruitchess", "github": "rigid94/FruitChess", "install": "install-fruitchess.elf", "author": "rigid94"},
  {"slug": "fruitcord", "github": "rigid94/Fruitcord", "install": "fruitcord.elf", "author": "rigid94"},
+ {"slug": "fruitdoom", "github": "rigid94/FruitDoom", "install": "install-fruitdoom.elf", "author": "rigid94"},
  {"slug": "fruitdabs", "github": "rigid94/FruitDabs", "install": "install-fruitdabs.elf", "author": "rigid94"},
  {"slug": "fruitscape", "github": "rigid94/FruitScape", "install": "install-fruitscape.elf", "author": "rigid94"},
  {"slug": "fruitscores", "github": "rigid94/FruitScores", "install": "install-fruitscores.elf", "author": "rigid94"},
