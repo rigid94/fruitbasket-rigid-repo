@@ -65,6 +65,10 @@ Logs, over FTP: /data/fruitbasket/apps/fruitdabs/fruitdabs.log (the app), bt.log
 
 The pairing keys are kept in puffcos.txt in the app's folder, in plain text, readable by anything on the console.
 
+## What's new in 2.1.3
+
+- Rebuilt on FruitBasket 0.3.4.
+
 ## What's new in 2.1.2
 
 - Puffcos in Range opens with the selector on its first row, so the D-pad works at once.
@@ -166,9 +170,9 @@ Coming from 1.x: each Puffco has to be paired once more, because the pairings ar
 
 ## Building
 
-Needs FruitBasket's source (v0.3.3) next to this folder as ../FruitBasket, or FRUITBASKET set to it, the PS5 payload SDK v0.50, clang/lld 18, and Python 3 with numpy and Pillow. The emoji are drawn at build time from the Noto Color Emoji font on the build machine (Debian / Ubuntu: fonts-noto-color-emoji and unicode-data).
+Needs FruitBasket's source (v0.3.4) next to this folder as ../FruitBasket, or FRUITBASKET set to it, the PS5 payload SDK v0.50, clang/lld 18, and Python 3 with numpy and Pillow. The emoji are drawn at build time from the Noto Color Emoji font on the build machine (Debian / Ubuntu: fonts-noto-color-emoji and unicode-data).
 
-On Windows, in WSL: sh wsl-build.sh release (it looks for the SDK in /opt/ps5-payload-sdk and FruitBasket in ../fruitbasket-v0.3.3-official). build.ps1 runs the same targets in Docker.
+On Windows, in WSL: sh wsl-build.sh release (it looks for the SDK in /opt/ps5-payload-sdk and FruitBasket in ../fruitbasket-v0.3.4-official). build.ps1 runs the same targets in Docker.
 
 ## What is in here
 

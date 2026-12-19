@@ -30,7 +30,7 @@ The buzz is off until you set it up once (Settings says "Not set up"); toasts wo
 
 ## Build
 
-In WSL or Linux with clang, the PS5 payload SDK, Python 3 with Pillow and NumPy, and FruitBasket v0.3.3 next to this folder:
+In WSL or Linux with clang, the PS5 payload SDK, Python 3 with Pillow and NumPy, and FruitBasket v0.3.4 next to this folder:
 
 tools/make_teams.py rebuilds the team table (teams_gen.h); do that before each release. Test files dropped in the app's folder: probe, sample, replay, probetoast, probebuzz (see the top of app.c).
 

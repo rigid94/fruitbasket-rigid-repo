@@ -31,7 +31,7 @@ The same JSON endpoints dominos.com uses in the browser (order.dominos.com/power
 
 ## Building
 
-On Windows, in WSL (Ubuntu with clang and the PS5 payload SDK in /opt/ps5-payload-sdk), with FruitBasket v0.3.3's source next to this folder as fruitbasket-v0.3.3-official (or FRUITBASKET=):
+On Windows, in WSL (Ubuntu with clang and the PS5 payload SDK in /opt/ps5-payload-sdk), with FruitBasket v0.3.4's source next to this folder as fruitbasket-v0.3.4-official (or FRUITBASKET=):
 
 wsl -d Ubuntu-24.04 -- sh wsl-build.sh test # PC tests against a pretend Domino's (nothing is ordered) wsl -d Ubuntu-24.04 -- sh wsl-build.sh release check # build/install-fruitslice.elf wsl -d Ubuntu-24.04 -- sh wsl-build.sh live # read-only check against the real hosts
 

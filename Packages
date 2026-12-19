@@ -27,8 +27,8 @@ SHA256: cbd99ddfe2109cdaf3e6791e84542dfa6de27ec4329e1983882d0f0568bb1257
 Readme: apps/digammarn/README_b24f6c2a.md
 
 Package: freebies
-Version: 0.1.1
-Date: 2026-12-18
+Version: 0.1.2
+Date: 2026-12-19
 Name: FruitFreebies
 Description: Free stuff near you from Trash Nothing, with alerts for new listings
 Depiction: Free stuff near you on the GTA VI phone, for FruitBasket on a PS5.
@@ -43,33 +43,37 @@ Depiction: Free stuff near you on the GTA VI phone, for FruitBasket on a PS5.
  - Alerts for new listings, for everything or only for words you choose
  .
  ...
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-freebies.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 6e398e02eed339ea1f25b1ce88b0d77f128a657b93179b2832765e78e9931ce5
 Author: rigid94
 Icon: apps/freebies/icon_ddfbab30d684.bc7
 IconSHA256: ddfbab30d6843945b797bdcc0d7c3c37afb60453ceec66774f2996398cf01589
-Filename: apps/freebies/freebies_0.1.1_8c939c64.elf
-Size: 1216832
-SHA256: 8c939c64613408a806dd5b7ecc6e86579508a1ce688775e9c4afc25f62a88c22
-Readme: apps/freebies/README_ec9880dd.md
+Filename: apps/freebies/freebies_0.1.2_30bced63.elf
+Size: 1216648
+SHA256: 30bced638208e4f12d9a9d2e17e70d4b2cf72d4cc5baf6e5b93c5dc4da864a28
+Readme: apps/freebies/README_94900e0c.md
 
 Package: fruitchat
-Version: 0.5.2
-Date: 2026-12-18
+Version: 0.5.3
+Date: 2026-12-19
 Name: FruitChat
 Description: Watch Twitch and read its chat on the phone, with alerts for subs, bits, raids and mentions
 Depiction: Twitch on the GTA VI phone: a channel's live video with its chat under it, and a toast in the game when somebody subscribes, cheers, raids or says your name. No Twitch account is needed. For a jailbroken PS5 with FruitBasket 0.3.0 or later. It is not made by or connected to Twitch.
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitchat.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 2ce1a303f9db739a4cab1878bc6cdfc5550f88cd17e22be94ffea1ca847f48c6
 Author: rigid94
 Icon: apps/fruitchat/icon_492f1cdc44c0.bc7
 IconSHA256: 492f1cdc44c0fa58936e5ab46ff2c8ef7031bc95ca2059ac7f3e86827dccb40c
-Filename: apps/fruitchat/fruitchat_0.5.2_a9d5b9d1.elf
+Filename: apps/fruitchat/fruitchat_0.5.3_b12fa1d0.elf
 Size: 8799784
-SHA256: a9d5b9d14cb742ee0a6a0559a4992e5eb6519f42a57c1dcd6b2a3fcf986b83c6
-Readme: apps/fruitchat/README_0db55f22.md
+SHA256: b12fa1d029ccd150002e58ca34557f0a57ed3185a85e70b8a6d98027cd12f54b
+Readme: apps/fruitchat/README_600be230.md
 
 Package: fruitchess
-Version: 0.2.1
-Date: 2026-12-18
+Version: 0.2.2
+Date: 2026-12-19
 Name: FruitChess
 Description: Play chess on Lichess against a friend or the computer, on the phone
 Depiction: Chess against a friend, or the computer, on the in-game phone: a FruitBasket app that plays on Lichess through its official Board API. The board is drawn on the phone and played with the controller.
@@ -77,34 +81,38 @@ Depiction: Chess against a friend, or the computer, on the in-game phone: a Frui
  The board as the app draws it (made by the drawing test on a PC, not a screenshot from the console).
  .
  Not made by, or affiliated with, Lichess or Chess.com.
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitchess.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 7ea5d508300d44d10caa6855b28375e9b4ea6809af3f2722865b37ccc9f1355c
 Author: rigid94
 Icon: apps/fruitchess/icon_c5058bf0cd11.bc7
 IconSHA256: c5058bf0cd1140d9569892345be0d2d75f8aeee64e2907b455415c223d0eeced
-Filename: apps/fruitchess/fruitchess_0.2.1_b0ae7f5b.elf
-Size: 793248
-SHA256: b0ae7f5b337dcfc53d24f1a1576766b2e0fd9d1453235aa7016a6fdc0845f017
-Readme: apps/fruitchess/README_68081cc3.md
+Filename: apps/fruitchess/fruitchess_0.2.2_752ece33.elf
+Size: 809632
+SHA256: 752ece335c37bda42e7e05b0185720b888a86367f7f03237f8ea5cd2a10a1f12
+Readme: apps/fruitchess/README_994bb9a8.md
 
 Package: fruitcord
-Version: 1.1.1
-Date: 2026-12-18
+Version: 1.1.2
+Date: 2026-12-19
 Name: Fruitcord
 Description: Unofficial Discord client: a bot of yours reads and writes from the phone
 Depiction: An unofficial Discord client for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. It signs in as a Discord bot that you make. On the in-game phone you read the servers the bot is in, write and reply with the console keyboard, and get a toast in the game when someone writes to the bot or mentions it or you.
  .
  Fruitcord is not made by, endorsed by or connected to Discord Inc.
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send fruitcord.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 af4f66d206130792911c7a4b2bb067e720183d3779ecdceba7de737ad155c8f3
 Author: rigid94
 Icon: apps/fruitcord/icon_6028278a27c5.bc7
 IconSHA256: 6028278a27c5c611baede6c28e9ecc8e38eafc95b0b3d54a12a064eaa2b0faea
-Filename: apps/fruitcord/fruitcord_1.1.1_163b0e9b.elf
+Filename: apps/fruitcord/fruitcord_1.1.2_63661acb.elf
 Size: 9632248
-SHA256: 163b0e9b681ac1ee0ad6edf9cb602f9f7fd6810e42f62dfcbf73410801caa6f0
-Readme: apps/fruitcord/README_cbfa2a16.md
+SHA256: 63661acb81b3128e7d292bd3f48ac351e9ec4f44f5f6fc970d2b2a6106283dd7
+Readme: apps/fruitcord/README_bac669d4.md
 
 Package: fruitdabs
-Version: 2.1.2
+Version: 2.1.3
 Date: 2026-12-19
 Name: FruitDabs
 Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth
@@ -113,95 +121,95 @@ Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailb
  2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included.
  .
  Not affiliated with Puffco, Rockstar Games, Take-Two or Sony. "Puffco" and "Peak Pro" are named only to say what the app works with.
-Changes: Puffcos in Range opens with the selector on its first row, so the D-pad works at once. Built with FruitBasket 0.3.3.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitdabs.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 7103c5052fd015c47fe3d33ef4dac72a69f38e792e7511d49319c2867fc3e91f
 Author: rigid94
 Icon: apps/fruitdabs/icon_f21e4db0d128.bc7
 IconSHA256: f21e4db0d1286757872772ba5906e400e29558da722edb896b0c9fbdc93dc7a6
-Filename: apps/fruitdabs/fruitdabs_2.1.2_f20fe479.elf
+Filename: apps/fruitdabs/fruitdabs_2.1.3_8c01a0bd.elf
 Size: 2552344
-SHA256: f20fe479d530bb21bd4610d1316467c3333e628e2e98d2ef9af5a7c662f6a062
-Readme: apps/fruitdabs/README_36704ac6.md
+SHA256: 8c01a0bd318ca041094f44f78fc75cf94357e09adc333165e89b14d6582a0e54
+Readme: apps/fruitdabs/README_ca786313.md
 
 Package: fruitdoom
-Version: 0.1
-Date: 2026-12-18
+Version: 0.1.1
+Date: 2026-12-19
 Name: FruitDoom
 Description: Doom on the phone, with the free Freedoom levels
 Depiction: FruitDoom plays Doom on the phone: the classic engine (Chocolate Doom by way of doomgeneric) with Freedoom: Phase 1, four free episodes and 36 levels, sound effects and music.
  D-pad to move and turn, Cross to fire, Square to open doors, L1 / R1 to step aside. GTA does not pause while you play.
  Got a WAD you own? Copy it to /data/fruitbasket/apps/fruitdoom/wads/ and choose it on the start screen.
  Unofficial. Not made by or connected to id Software, ZeniMax or Rockstar Games.
-Changes: First release. Doom on the GTA VI phone with Freedoom: Phase 1 (36 levels, sound and music). Built against FruitBasket v0.3.3.
- Install: send install-fruitdoom.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or add it from a FruitBasket source.
- sha256 3c18c44e679be0b172bef5ebbe0304c60979f3b2d4ab52fa1cfb8ac8ed7b237e
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitdoom.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 56aa2d7b3a9347f480b7e32b2ab2ff893f8a0064c33ab5750e367d7378dace0a
  Unofficial. Not made by or connected to id Software, ZeniMax, Bethesda or Rockstar Games. The Freedoom project does not endorse this app.
 Author: rigid94
 Icon: apps/fruitdoom/icon_624bc6011a99.bc7
 IconSHA256: 624bc6011a997f3ab988eac503af3ea5280accfc0b689daa76662fb729bc06cd
-Filename: apps/fruitdoom/fruitdoom_0.1_a842a03f.elf
+Filename: apps/fruitdoom/fruitdoom_0.1.1_b3fb3c04.elf
 Size: 11455688
-SHA256: a842a03f5fcc74a5f63d2395d50088a606b43187b1d7e8be0004ce1cd94d51c3
-Readme: apps/fruitdoom/README_00d4b1b7.md
+SHA256: b3fb3c04757808170420165e9453db6a4905a6a315cb50b6023a87873a2e77a1
+Readme: apps/fruitdoom/README_85e3b6d7.md
 
 Package: fruitscape
-Version: 0.1.1
-Date: 2026-12-18
+Version: 0.1.2
+Date: 2026-12-19
 Name: FruitScape
 Description: Old School RuneScape on the phone: your RuneLite window, streamed from your PC
 Depiction: FruitScape shows the RuneLite window of your own PC on the phone and sends the pointer, clicks and a few keys back.
  RuneLite itself stays on the PC: run FruitScape Host there (it comes with the app, see its GitHub page) and pair the console once with the code it shows.
  For your home network. Not made by or connected to Jagex or RuneLite.
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitscape.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 322a8d202e25c5ecf8b5d0242ee245aef586fbace908a9eee038c96e13bf5204
 Author: rigid94
 Icon: apps/fruitscape/icon_14ce20c8ce60.bc7
 IconSHA256: 14ce20c8ce607aad3e74ae7a6b34a438b079de4e601de8f4ff24cb380c93a0f0
-Filename: apps/fruitscape/fruitscape_0.1.1_8b854fdd.elf
+Filename: apps/fruitscape/fruitscape_0.1.2_91fbc82f.elf
 Size: 606440
-SHA256: 8b854fdd161267c057982de9db11f9e81da7592a8409308eb5d3b91050edb635
-Readme: apps/fruitscape/README_b1aae00e.md
+SHA256: 91fbc82f2bb97595d2b655e523ffa8c8c25656b2771320e7c75f43dc50f84202
+Readme: apps/fruitscape/README_a5df9f53.md
 
 Package: fruitscores
-Version: 0.4.2
-Date: 2026-12-18
+Version: 0.4.3
+Date: 2026-12-19
 Name: FruitScores
 Description: Live scores, with a toast and a buzz when your team scores. Unofficial.
 Depiction: Live sports scores on the GTA VI in-game phone, for FruitBasket on a PS5. Follow up to 20 teams. When one of them scores, the game shows a toast and the controller can buzz, with the phone put away too. Any other game can be picked for alerts as well.
  .
  Leagues: NFL, NBA, MLB, NHL, WNBA, college football, men's college basketball, Premier League, MLS, La Liga, Bundesliga, Serie A, Ligue 1, Liga MX, Champions League.
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitscores.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 f689bc986f340732088be9c9efcae3d8102d0ab5f1b4dedb63f7e70f23ec4507
 Author: rigid94
 Icon: apps/fruitscores/icon_e34a73ab7c76.bc7
 IconSHA256: e34a73ab7c76ca3316bc11280ab1164276c9a3167bf887dbdd2db7314785b31f
-Filename: apps/fruitscores/fruitscores_0.4.2_0ca48f89.elf
+Filename: apps/fruitscores/fruitscores_0.4.3_a49238f1.elf
 Size: 1379768
-SHA256: 0ca48f89b35a95ab30b8f8d064067a64d9d0e2ff949f68b02f8d50076b4fdb26
-Readme: apps/fruitscores/README_89c74c6e.md
+SHA256: a49238f19d56f35e7779b95b75a7375d84a576823ed35bcf3c94384e36526e87
+Readme: apps/fruitscores/README_ee3e06b8.md
 
 Package: fruitslice
-Version: 0.1.2
+Version: 0.1.3
 Date: 2026-12-19
 Name: FruitSlice
 Description: Order Domino's delivery and track it from the phone. Unofficial, cash at the door.
 Depiction: Order a Domino's delivery from the iFruit phone in GTA VI. A FruitBasket app for a jailbroken PS5. Unofficial: not made by, endorsed by, or affiliated with Domino's.
-Changes: Order a Domino's delivery from the iFruit phone in GTA VI. A FruitBasket app for a jailbroken PS5. Unofficial: not made by, endorsed by, or affiliated with Domino's.
- Install: send install-fruitslice.elf to the console's ELF loader (port 9021) with GTA VI closed. Built with the FruitBasket 0.3.3 SDK.
- - Your details typed once on the console's keyboard, then the store that delivers to you, its menu, prices and delivery coupons.
- - Cart, pricing from Domino's (food, delivery fee, tax), and ordering with two presses a moment apart.
- - Paid in cash to the driver only. No card, no Domino's account.
- - An order tracker with phone toasts.
- - List pages open with the selector on their first row.
- US stores, delivery only. Placing an order has only been run against a pretend server; see the README's "Not yet proven".
- ...
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitslice.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 a23765539f5eaace294cf57c80959c7e7bf2676690ccb9904aab7f66e93a5f16
 Author: rigid94
 Icon: apps/fruitslice/icon_7055b3ed6373.bc7
 IconSHA256: 7055b3ed6373cb7707e39af707c54839da1327a23b4a47f3a24600b5b98d87d4
-Filename: apps/fruitslice/fruitslice_0.1.2_d9fe3fbc.elf
+Filename: apps/fruitslice/fruitslice_0.1.3_3e0ed60a.elf
 Size: 641792
-SHA256: d9fe3fbc21e75012116b04985b6df5161a22907e8605b57ab9b4a00db3a45f96
-Readme: apps/fruitslice/README_2ce39b17.md
+SHA256: 3e0ed60a9a12e1055ca6a1b7aac0366d1f3f26e7faab847e7896e1dad627e3f3
+Readme: apps/fruitslice/README_62d31bd6.md
 
 Package: fruitstats
-Version: 0.3.2
+Version: 0.3.3
 Date: 2026-12-19
 Name: FruitStats
 Description: The PS5's temperatures, fan, memory and running payloads
@@ -213,18 +221,20 @@ Depiction: A PS5 system monitor on GTA VI's phone, as a FruitBasket app. It only
  - System: °C or °F, an optional heat alert (off by default), free space, uptime and firmware.
  .
  Needs FruitBasket 0.2.9 or later. Checked on firmware 13.60 only; a reading another firmware lacks shows "--".
-Changes: The Running page opens with the selector on its first row, so the D-pad works at once. Built with FruitBasket 0.3.3.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitstats.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 fbbfc67e40c8e33badc609d6fd4580faf4e017f63b087cb0984bc69d853e6e5f
 Author: rigid94
 Icon: apps/fruitstats/icon_b1996708adac.bc7
 IconSHA256: b1996708adac6b2d93c789b22b00de50ed2604d2d5987e9bd87a2ae702a1dae7
-Filename: apps/fruitstats/fruitstats_0.3.2_a3f7e38a.elf
+Filename: apps/fruitstats/fruitstats_0.3.3_73df07fc.elf
 Size: 610152
-SHA256: a3f7e38a9ef392cb56de7e459fdf59ef329f25a3daf26c505c55e36798d41425
-Readme: apps/fruitstats/README_c9343661.md
+SHA256: 73df07fc44676f43d5361eaf7154c27dcf439d9597404441b831a984599927a4
+Readme: apps/fruitstats/README_7fccc106.md
 
 Package: fruitsurf
-Version: 0.3.1
-Date: 2026-12-18
+Version: 0.3.2
+Date: 2026-12-19
 Name: FruitSurf
 Description: A small web browser with ad block and MP4 video
 Depiction: A small web browser for the in-game phone in GTA VI, with an ad block and MP4 video: a FruitBasket app for a jailbroken PS5. Pages are drawn by NetSurf 3.11 on the console itself and steered with the controller.
@@ -232,18 +242,20 @@ Depiction: A small web browser for the in-game phone in GTA VI, with an ad block
  A screenshot from the PS5.
  .
  Not made by or affiliated with the NetSurf project.
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitsurf.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 384bc059e92120523bcbc759ba8deb924538293cac3262a9e4a7843a48435f6b
 Author: rigid94
 Icon: apps/fruitsurf/icon_50aa04cf68d0.bc7
 IconSHA256: 50aa04cf68d0b34a8b4a606cbf310b22192c48306f9d6f276d9a528e7e30bac5
-Filename: apps/fruitsurf/fruitsurf_0.3.1_b0816b96.elf
+Filename: apps/fruitsurf/fruitsurf_0.3.2_74ba78b3.elf
 Size: 14694480
-SHA256: b0816b964b6aec16be95494f8bf793b76e24b9b47bfe69a6eeff12faae1f23d2
-Readme: apps/fruitsurf/README_2e31ff81.md
+SHA256: 74ba78b3ee42ca3267e2cdca5dfa9ac21df2d8b9bcc14b91e7aed012e6f8b21f
+Readme: apps/fruitsurf/README_4ab295df.md
 
 Package: fruittube
-Version: 1.0.1
-Date: 2026-12-18
+Version: 1.0.2
+Date: 2026-12-19
 Name: FruitTube
 Description: Anonymous YouTube on the phone screen, with SponsorBlock skipping
 Depiction: An unofficial YouTube player for the phone in GTA VI, built as a FruitBasket app for a jailbroken PS5. Search or open Trending on the in-game phone, pick a video, and it plays on the phone's screen with the sound through the TV. Live broadcasts play too.
@@ -251,34 +263,33 @@ Depiction: An unofficial YouTube player for the phone in GTA VI, built as a Frui
  FruitTube is not made by, endorsed by or connected to YouTube, Google, Rockstar, Take-Two or SponsorBlock.
  .
  It intentionally has no Google login and no YouTube API key. Search and the video streams come through the configured Invidious-compatible proxy; SponsorBlock data comes from SponsorBlock's public API. Videos play on the phone's own screen. Nothing opens the PS5 browser.
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruittube.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 73d1b54d4e145cb85a10f450c3369aba8c5cf0d8c2dde51d08cf400f8452d7b6
 Author: rigid94
 Icon: apps/fruittube/icon_cd63f4b86952.bc7
 IconSHA256: cd63f4b86952634cef9677e57830f36e4b535ec59896c716e858c6cbf542d24a
-Filename: apps/fruittube/fruittube_1.0.1_cb1a50be.elf
+Filename: apps/fruittube/fruittube_1.0.2_9329674a.elf
 Size: 5462192
-SHA256: cb1a50be12cf83cbe3b0740bb6c6efa1f43f95bf28d4f0c602bde039b29542c1
-Readme: apps/fruittube/README_038c340d.md
+SHA256: 9329674a9981baea8cf25ac95e52d678bcdaa52454bf9f9cb97f5ff0cfffb5a8
+Readme: apps/fruittube/README_b48d885a.md
 
 Package: fruitweather
-Version: 0.1.1
-Date: 2026-12-18
+Version: 0.1.2
+Date: 2026-12-19
 Name: FruitWeather
 Description: Forecast, rain radar and storm alerts from the National Weather Service. Unofficial.
 Depiction: The forecast, rain radar and storm alerts on the GTA VI phone, as a FruitBasket app.
  .
  > Don't rely on FruitWeather as your only warning. It works only while GTA VI and the app are running, and alerts can > arrive late or not at all. Keep phone emergency alerts or a NOAA Weather Radio on.
-Changes: The forecast, rain radar and storm alerts on the GTA VI phone. Built on FruitBasket 0.3.3.
- - Now, Forecast, Radar, Alerts: current conditions, 24 hours with a chart or 7 days, the last hour of radar on a drawn map (three zooms), and every active alert with its full text.
- - Toasts for warnings (and tornado and severe thunderstorm watches, by default) whose area comes within 5 miles of your first place, checked every minute while the game runs.
- - US data from the National Weather Service; outside the US the forecast is Open-Meteo's, and Radar and Alerts say they cover the US only.
- - Places are typed in and kept only on the console. No IP location.
- ...
+Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
+ Install: send install-fruitweather.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
+ sha256 1128bebb7bd736af9d4fa4ca0366708fe8eedced992ac462f335329b563eb0d3
 Author: rigid94
 Icon: apps/fruitweather/icon_e92da861b83b.bc7
 IconSHA256: e92da861b83b66f6e4d00f49317929e7f689fa1cb8d2168abac4bc1c5c2d45b4
-Filename: apps/fruitweather/fruitweather_0.1.1_57e9e1f8.elf
+Filename: apps/fruitweather/fruitweather_0.1.2_41d0a5a5.elf
 Size: 4478712
-SHA256: 57e9e1f86c3d906937fd6e8970b34d825a78c9e11e6a900ee6342d40ddc11fbc
-Readme: apps/fruitweather/README_17448280.md
+SHA256: 41d0a5a55a083d857c4c333d56cf2c12d32506605845011e7b253f6f5bb22dcd
+Readme: apps/fruitweather/README_2c4f76ba.md
 

@@ -27,7 +27,7 @@ Copy a Doom IWAD you own to /data/fruitbasket/apps/fruitdoom/wads/ (FTP) and pic
 
 ## Building
 
-In WSL (Ubuntu 24.04 with clang 18, python3-pil, python3-numpy, the PS5 payload SDK in /opt/ps5-payload-sdk), with FruitBasket v0.3.3's source next to this folder (fruitbasket-v0.3.3-official, or set FRUITBASKET):
+In WSL (Ubuntu 24.04 with clang 18, python3-pil, python3-numpy, the PS5 payload SDK in /opt/ps5-payload-sdk), with FruitBasket v0.3.4's source next to this folder (fruitbasket-v0.3.4-official, or set FRUITBASKET):
 
 - make test: every Phase 1 level for 30 seconds with made-up input under AddressSanitizer and UBSan, Freedoom's demos twice, the pad, saves, WAD checks, and the app on the SDK's desktop phone with the real engine. Screens land in build/test/app/test-*.png.
 - make release: build/install-fruitdoom.elf, the installer (about 11.6 MB: Freedoom travels compressed inside the app and is unpacked to wads/ on the first start, checked by SHA-256).

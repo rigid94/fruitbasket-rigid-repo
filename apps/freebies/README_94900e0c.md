@@ -35,7 +35,7 @@ Settings also has the distance (5, 10, 25 or 50 miles), how often to look for ne
 
 ## Building
 
-Needs FruitBasket's source (v0.3.3) next to this folder, or FRUITBASKET=/path/to/FruitBasket, and the PS5 payload SDK.
+Needs FruitBasket's source (v0.3.4) next to this folder, or FRUITBASKET=/path/to/FruitBasket, and the PS5 payload SDK.
 
 Console tests, as empty files in the app's folder: sample fills the list with made-up rows (to look at the screens without a key), probe asks for the list and logs how it went, probetoast shows a sample alert.
 
