@@ -1,6 +1,6 @@
 # fruitbasket-rigid-repo
 
-rigid94's apps for the phone in GTA VI, and Digamma by Bentley734, as a source for [FruitBasket](https://github.com/hadobedo/FruitBasket) on a
+rigid94's apps for the phone in GTA VI, as a source for [FruitBasket](https://github.com/hadobedo/FruitBasket) on a
 jailbroken PS5.
 
 ## Add it to FruitBasket
@@ -17,7 +17,6 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 
 | | package | app | what it does | license |
 | --- | --- | --- | --- | --- |
-| | `digammarn` | [Digamma RN](https://github.com/Bentley734/Digamma-RN) by Bentley734 | Plays Game Boy, GBC, GBA, NES, SNES and Genesis games you bring yourself. Experimental React Native edition; its name on the phone is Digamma | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/Fruitcord/main/icon.png" width="48" alt="Fruitcord icon"> | `fruitcord` | [Fruitcord](https://github.com/rigid94/Fruitcord) | Unofficial Discord client. Signs in as a bot you make | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitFreebies/main/icon.png" width="48" alt="FruitFreebies icon"> | `freebies` | [FruitFreebies](https://github.com/rigid94/FruitFreebies) | Free stuff near you, from Trash Nothing. Needs your own API key | GPL-3.0 |
 | <img src="https://raw.githubusercontent.com/rigid94/FruitChat/main/icon.png" width="48" alt="FruitChat icon"> | `fruitchat` | [FruitChat](https://github.com/rigid94/FruitChat) | Twitch: a channel's live video and chat, with toasts for subs, cheers and raids. No account needed | GPL-3.0 |
@@ -35,10 +34,6 @@ Then open FruitBasket on the phone. The apps show up in its list next to the one
 Each app's source is in its own repo, tagged per release.
 
 ## Screenshots
-
-### Digamma RN
-
-![Pokémon Yellow in Digamma RN on the phone in GTA VI](docs/digamma-rn.jpg)
 
 ### Fruitcord
 

@@ -1,31 +1,3 @@
-Package: digammarn
-Version: 0.1.4
-Date: 2026-12-17
-Name: Digamma
-Description: Play six classic systems on iFruit with a React Native library and independent saves.
-Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, SNES and Genesis games on the iFruit phone. This edition pairs a React Native library with Digamma's native player. Choose from eight themes, matching splash screens and launcher icons.
- .
- Both editions appear as Digamma on iFruit. Each has its own ROM library, saves and Quick Resume. Choose different icons in Settings to tell them apart. Bring your own games.
- .
- Download Digamma v0.1.4 for FruitBasket 0.3.0. Browse 17 built-in controller options and your own PNGs in Settings. The preview changes as you scroll, and the volume bar shows your current level.
- .
- ...
-Changes: Preview controller skins in Settings before starting a game. Use Left and Right to browse the 17 built-in choices and your own PNGs. Cross advances to the next skin.
- - The name on iFruit and in FruitBasket is now Digamma. Your library, saves, and settings stay in the same folder.
- - Standard skins show the controls up close. Rayquaza SP shows the full lid and controls, and Plain shows “Screen only.”
- - The counter shows your place in the list. If a custom PNG cannot be displayed, the preview flags it as invalid.
- - All ten settings fit on one screen, with a volume bar beside the percentage.
- Desktop renders of Digamma with fictional game names. The top row shows GBC Dandelion, Rayquaza SP and Atomic Purple.
- Use FruitBasket 0.3.0. Close GTA VI and choose one download.
- ...
-Author: Bentley734
-Icon: apps/digammarn/icon_385c76dac718.bc7
-IconSHA256: 385c76dac71833a92c78ab178432d15d5aef37729fd1d4632aebcec4b3cc74e0
-Filename: apps/digammarn/digammarn_0.1.4_cbd99ddf.elf
-Size: 21641336
-SHA256: cbd99ddfe2109cdaf3e6791e84542dfa6de27ec4329e1983882d0f0568bb1257
-Readme: apps/digammarn/README_b24f6c2a.md
-
 Package: freebies
 Version: 0.1.2
 Date: 2026-12-19
