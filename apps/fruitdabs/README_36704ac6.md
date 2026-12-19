@@ -65,6 +65,10 @@ Logs, over FTP: /data/fruitbasket/apps/fruitdabs/fruitdabs.log (the app), bt.log
 
 The pairing keys are kept in puffcos.txt in the app's folder, in plain text, readable by anything on the console.
 
+## What's new in 2.1.2
+
+- Puffcos in Range opens with the selector on its first row, so the D-pad works at once.
+
 ## What's new in 2.1.1
 
 - Rebuilt on FruitBasket 0.3.3.

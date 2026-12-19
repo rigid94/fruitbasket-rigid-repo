@@ -104,8 +104,8 @@ SHA256: 163b0e9b681ac1ee0ad6edf9cb602f9f7fd6810e42f62dfcbf73410801caa6f0
 Readme: apps/fruitcord/README_cbfa2a16.md
 
 Package: fruitdabs
-Version: 2.1.1
-Date: 2026-12-18
+Version: 2.1.2
+Date: 2026-12-19
 Name: FruitDabs
 Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth
 Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
@@ -113,14 +113,14 @@ Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailb
  2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included.
  .
  Not affiliated with Puffco, Rockstar Games, Take-Two or Sony. "Puffco" and "Peak Pro" are named only to say what the app works with.
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: Puffcos in Range opens with the selector on its first row, so the D-pad works at once. Built with FruitBasket 0.3.3.
 Author: rigid94
 Icon: apps/fruitdabs/icon_f21e4db0d128.bc7
 IconSHA256: f21e4db0d1286757872772ba5906e400e29558da722edb896b0c9fbdc93dc7a6
-Filename: apps/fruitdabs/fruitdabs_2.1.1_4aa5e8db.elf
+Filename: apps/fruitdabs/fruitdabs_2.1.2_f20fe479.elf
 Size: 2552344
-SHA256: 4aa5e8dbf5f7ef4c5114321d7f789b7d8f6c765743e33669c422fe66c49b3337
-Readme: apps/fruitdabs/README_90651d38.md
+SHA256: f20fe479d530bb21bd4610d1316467c3333e628e2e98d2ef9af5a7c662f6a062
+Readme: apps/fruitdabs/README_36704ac6.md
 
 Package: fruitdoom
 Version: 0.1
@@ -201,8 +201,8 @@ SHA256: d9fe3fbc21e75012116b04985b6df5161a22907e8605b57ab9b4a00db3a45f96
 Readme: apps/fruitslice/README_2ce39b17.md
 
 Package: fruitstats
-Version: 0.3.1
-Date: 2026-12-18
+Version: 0.3.2
+Date: 2026-12-19
 Name: FruitStats
 Description: The PS5's temperatures, fan, memory and running payloads
 Depiction: A PS5 system monitor on GTA VI's phone, as a FruitBasket app. It only reads: it changes no setting and stops no payload.
@@ -213,13 +213,13 @@ Depiction: A PS5 system monitor on GTA VI's phone, as a FruitBasket app. It only
  - System: °C or °F, an optional heat alert (off by default), free space, uptime and firmware.
  .
  Needs FruitBasket 0.2.9 or later. Checked on firmware 13.60 only; a reading another firmware lacks shows "--".
-Changes: Rebuilt on FruitBasket 0.3.3. No changes to the app itself. The installer now writes the console's FruitBasket version to install.log.
+Changes: The Running page opens with the selector on its first row, so the D-pad works at once. Built with FruitBasket 0.3.3.
 Author: rigid94
 Icon: apps/fruitstats/icon_b1996708adac.bc7
 IconSHA256: b1996708adac6b2d93c789b22b00de50ed2604d2d5987e9bd87a2ae702a1dae7
-Filename: apps/fruitstats/fruitstats_0.3.1_80b43c6c.elf
-Size: 610120
-SHA256: 80b43c6cfa5a9aceab09c98ff477466559df27abdd19cdf24593676249781f85
+Filename: apps/fruitstats/fruitstats_0.3.2_a3f7e38a.elf
+Size: 610152
+SHA256: a3f7e38a9ef392cb56de7e459fdf59ef329f25a3daf26c505c55e36798d41425
 Readme: apps/fruitstats/README_c9343661.md
 
 Package: fruitsurf
