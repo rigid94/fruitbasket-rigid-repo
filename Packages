@@ -84,25 +84,35 @@ SHA256: 63661acb81b3128e7d292bd3f48ac351e9ec4f44f5f6fc970d2b2a6106283dd7
 Readme: apps/fruitcord/README_bac669d4.md
 
 Package: fruitdabs
-Version: 2.1.3
-Date: 2026-12-19
+Version: 3.0
+Date: 2026-12-23
 Name: FruitDabs
 Description: Run a Puffco Peak Pro from the phone, over the PS5's own Bluetooth
 Depiction: Control a Puffco Peak Pro from the in-game phone in GTA VI on a jailbroken PS5, over the PS5's own Bluetooth. No dongle and no real phone in between. A FruitBasket app.
  .
- 2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included.
+ 2.0 is an entire rewrite. It has a superior new Bluetooth engine that fixes all the known connection and disconnection issues of 1.x, new pages, and moving pictures. 2.1 makes its notifications show up everywhere in the game, the TV and first-person inspect view included. 3.0 adds a color palette, eight heat profiles, boost settings, more heat or time in the middle of a dab, a real countdown and Bluetooth that other FruitBasket apps can share.
  .
- Not affiliated with Puffco, Rockstar Games, Take-Two or Sony. "Puffco" and "Peak Pro" are named only to say what the app works with.
-Changes: Rebuilt on FruitBasket 0.3.4. No changes to the app itself: the 0.3.4 SDK reads and writes game memory in one-page pieces, so a big copy can no longer stall.
- Install: send install-fruitdabs.elf to the PS5's ELF loader (port 9021) with GTA VI closed, or update it from a FruitBasket source.
- sha256 7103c5052fd015c47fe3d33ef4dac72a69f38e792e7511d49319c2867fc3e91f
+ The phone is a real screenshot of 3.0's Home page. The Puffco and the hand that holds it were added to the picture.
+ .
+ ...
+Changes: - New home icon: the Peak Pro in Home's ring of light, in rainbow colors.
+ - Shares Bluetooth with other FruitBasket apps: it says which app is using it, waits, and lets go when it is done.
+ - Color palette: pick a color straight from it with the D-pad and Cross. It replaces the wheel and its Presets row.
+ - Eight heat profiles: four more, kept on the PS5, that swap with the one in use.
+ - Boost Settings: the heat and the time a boost adds, for each profile or for all of them.
+ - Fully Charged notification.
+ - Cleaning reminder every 20 dabs, or as often as you like (Stats).
+ - Real countdown: the time left is now the Puffco's own, boosts included.
+ - +10°F and +10 Sec in the middle of a dab, and Boost now adds what Boost Settings says.
+ - Battery details: dabs left on this charge, and the time until it is charged.
+ ...
 Author: rigid94
-Icon: apps/fruitdabs/icon_f21e4db0d128.bc7
-IconSHA256: f21e4db0d1286757872772ba5906e400e29558da722edb896b0c9fbdc93dc7a6
-Filename: apps/fruitdabs/fruitdabs_2.1.3_8c01a0bd.elf
-Size: 2552344
-SHA256: 8c01a0bd318ca041094f44f78fc75cf94357e09adc333165e89b14d6582a0e54
-Readme: apps/fruitdabs/README_ca786313.md
+Icon: apps/fruitdabs/icon_c15555f5fb29.bc7
+IconSHA256: c15555f5fb295e322b2a029a41c8eed29da3dbc0c01c92f3c60106f09b2a0ccd
+Filename: apps/fruitdabs/fruitdabs_3.0_3ec6563e.elf
+Size: 2720496
+SHA256: 3ec6563e3ee58c3e21688a579c017e874dc16382d66c1ef760d420acec9b66c6
+Readme: apps/fruitdabs/README_f6b398c1.md
 
 Package: fruitdoom
 Version: 0.1.1
